@@ -12,6 +12,23 @@ class FixedDateTime(datetime):
 
 
 class GachaScheduleTests(unittest.TestCase):
+    def test_trickcal_uses_variant_name_and_excludes_relic_gacha(self):
+        html = ('<table><tr><th>ガチャ</th><th>おすすめ度/開催期間</th></tr>'
+                '<tr><td><a href=\'#1\'>▼メイドスピッキーピックアップガチャ</a></td>'
+                '<td>★★★★★〜12/3 10:59</td></tr>'
+                '<tr><td>▼メイドスピッキー愛用カードガチャ</td><td>★★★★★〜12/3 10:59</td></tr>'
+                '<tr><td>▼キャロット愛用カードガチャ</td><td>★★★★・〜12/3 10:59</td></tr>'
+                '<tr><td>▼ピックアップ使徒選択ガチャ</td><td>★★★★・〜12/3 10:59</td></tr>'
+                '</table><h3 id="1">スピッキー(メイド)ピックアップガチャ</h3>')
+        with patch.object(server, "datetime", FixedDateTime):
+            self.assertEqual(server.gacha_chars(html), ["スピッキー(メイド)"])
+        class AfterEnd(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(2026, 12, 4, tzinfo=tz)
+        with patch.object(server, "datetime", AfterEnd):
+            self.assertEqual(server.gacha_chars(html), [])
+
     def test_schedule_keeps_stars_inside_names(self):
         html = (
             '<table><tr><th colspan="4">前半(11/11~12/02)</th></tr>'

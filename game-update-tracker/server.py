@@ -265,6 +265,9 @@ def _gacha_row_chars(name_cell, period_cell):
         nm = re.sub(r"[（(].*?[）)]", "", m.group(1)).strip()
         if _valid_name(nm) and len(nm) >= 2 and not _GACHA_BADNAME.search(nm) and nm not in out:
             out.append(nm)
+    pickup = re.fullmatch(r"(.+?)ピックアップガチャ", name_cell.lstrip("▼▶ "))
+    if not out and pickup and _valid_name(pickup.group(1)):
+        return [pickup.group(1)]
     if not out and "ガチャ" in name_cell and not re.search(r"武器|祈願|シミュ|PICKUP|契約", name_cell):
         nm = re.sub(r"[（(].*?[）)]", "", name_cell).replace("ガチャ", "").strip()
         if _valid_name(nm) and len(nm) >= 2 and not _GACHA_BADNAME.search(nm):
@@ -282,11 +285,19 @@ def gacha_chars(html):
         if "おすすめ度" not in flat and "オススメ度" not in flat and "ピックアップ" not in flat and "PU対象" not in flat:
             continue
         for r in re.findall(r"(?is)<tr.*?</tr>", tbl):
-            cells = [_clean(c) for c in re.findall(r"(?is)<t[dh].*?</t[dh]>", r)]
+            raw_cells = re.findall(r"(?is)<t[dh].*?</t[dh]>", r)
+            cells = [_clean(c) for c in raw_cells]
             if len(cells) < 2:
                 continue
             c0 = re.sub(r"▶.*$", "", cells[0]).strip()
-            if any(w in c0 for w in ("武器", "音動機", "光円錐", "モチーフ", "集録", "常設", "恒常")):
+            anchor = re.search(r'''href=["']#([^"']+)["']''', raw_cells[0])
+            if anchor:
+                heading = re.search(r'(?is)<h[23]\b[^>]*id="' + re.escape(anchor.group(1))
+                                    + r'"[^>]*>(.*?)</h[23]>', html)
+                if heading:
+                    c0 = _clean(heading.group(1))
+            if any(w in c0 for w in ("武器", "音動機", "光円錐", "モチーフ", "集録", "常設", "恒常",
+                                    "愛用カード", "愛用遺物", "使徒選択")):
                 continue
             period = " ".join(cells[1:])
             names = []
@@ -310,7 +321,9 @@ def gacha_chars(html):
                 except ValueError:
                     return None
 
-            end_only = len(dm) == 1 and "まで" in dates_text and "から" not in dates_text
+            end_only = (len(dm) == 1 and "から" not in dates_text
+                        and ("まで" in dates_text or re.search(
+                            r"[~〜～]\s*(?:\d{4}[年/／])?\d{1,2}[月/／]\d{1,2}", dates_text)))
             start = None if end_only else date_at(0)
             end = date_at(0) if end_only else (date_at(1) if len(dm) >= 2 else None)
             if ((end_only and end and today <= end)
