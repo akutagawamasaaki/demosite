@@ -104,5 +104,18 @@
     "gamsgo": null,
     "tier_url": "https://gamewith.jp/trickcal/518054",
     "next_date_url": "https://gamewith.jp/trickcal/"
+  },
+  {
+    "id": "azurpromilia",
+    "name": "アズールプロミリア",
+    "short": "アズプロ",
+    "operator": "Manjuu / Yostar",
+    "status": "live",
+    "provider": "game8",
+    "url": "https://game8.jp/azurpromilia",
+    "gamsgo": null,
+    "tier_url": "https://game8.jp/azurpromilia/844719",
+    "next_date_url": "https://game8.jp/azurpromilia/847880",
+    "gacha_url": "https://game8.jp/azurpromilia/847880"
   }
 ]

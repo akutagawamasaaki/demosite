@@ -55,6 +55,35 @@ class GachaScheduleTests(unittest.TestCase):
 
 
 class Game8TierTests(unittest.TestCase):
+    def test_azur_rank_subheadings_ignore_attributes_and_other_sections(self):
+        html = ('<h2>最強キャラの評価</h2><h3>SSランク</h3><table>'
+                '<tr><td rowspan="3"><a href="https://game8.jp/azurpromilia/846241">'
+                '<img alt="塗山小玉画像" data-src="https://img.game8.jp/tama.webp">塗山小玉</a></td></tr>'
+                '<tr><td><img alt="風画像"></td></tr></table>'
+                '<h3>Sランク</h3><table><tr><td><a href="https://game8.jp/azurpromilia/123">'
+                '<img alt="シャル画像">シャル</a></td></tr></table>'
+                '<h2>関連記事</h2><a href="/other">対象外</a>')
+        self.assertEqual(server.parse_tier_game8(html), [
+            {"rank": "SS", "chars": ["塗山小玉"]}, {"rank": "S", "chars": ["シャル"]}])
+        links, images = server._game8_char_maps(html)
+        self.assertEqual(links["塗山小玉"], "https://game8.jp/azurpromilia/846241")
+        self.assertEqual(images["塗山小玉"], "https://img.game8.jp/tama.webp")
+
+    def test_azur_current_pickup_and_endfield_format(self):
+        class DecemberDateTime(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return cls(2026, 12, 1, tzinfo=tz)
+
+        html = ('<table><tr><td>開催期間 2026/11/26(木)〜2026/12/17(木)4:59'
+                ' おすすめ度 ★★★★☆ PU★5 塗山小玉</td></tr>'
+                '<tr><td>開催期間 2026/12/17(木)〜2027/1/5(火)4:59 PU★5 源千代</td></tr>'
+                '<tr><td>開催期間 2026/11/1(日)〜2026/11/26(木) PU★5 終了キャラ</td></tr></table>')
+        with patch.object(server, "datetime", DecemberDateTime):
+            self.assertEqual(server.game8_gacha_chars(html), ["塗山小玉"])
+            self.assertEqual(server.game8_gacha_chars(html.replace('PU★5 塗山小玉', 'PUキャラ 塗山小玉')),
+                             ["塗山小玉"])
+
     def test_rank_sections_restore_js_ranking_without_badges(self):
         html = '<div class="react-user_rating_tier_tabs-wrapper"></div>'
         expected = []

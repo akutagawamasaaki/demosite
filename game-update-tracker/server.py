@@ -916,8 +916,12 @@ def parse_tier_game8(html):
     if by:
         return [{"rank": r, "chars": list(dict.fromkeys(by[r]))} for r in order if by.get(r)][:4]
     # JS描画の表にランクバッジが無い場合、本文のランク別評価・解説を使う。
-    for section in re.finditer(r"(?is)<h2\b[^>]*>(.*?)</h2>(.*?)(?=<h2\b|$)", html):
-        rank = re.fullmatch(r"(SS|S\+|[SABCD])ランクキャラの評価・解説", _clean(section.group(1)))
+    sections = []
+    for level in (2, 3):
+        sections.extend(re.finditer(
+            rf"(?is)<h{level}\b[^>]*>(.*?)</h{level}>(.*?)(?=<h{level}\b|<h2\b|$)", html))
+    for section in sections:
+        rank = re.fullmatch(r"(SS|S\+|[SABCD])ランク(?:キャラの評価・解説)?", _clean(section.group(1)))
         if not rank:
             continue
         for row in re.findall(r"(?is)<tr\b[^>]*>(.*?)</tr>", section.group(2)):
@@ -941,7 +945,7 @@ def _game8_char_maps(html):
     link, img = {}, {}
     for m in re.finditer(r'(?is)<a[^>]*href="(https://game8\.jp/[a-z0-9\-]+/\d+)"[^>]*>(.*?)</a>', html):
         inner = m.group(2)
-        am = re.search(r'alt="([^"]*?)のアイコン"', inner)
+        am = re.search(r'alt="([^"]*?)(?:のアイコン|画像)"', inner)
         txt = _clean(re.sub(r"(?is)<img\b[^>]*>", "", inner))
         nm = am.group(1).strip() if am else (txt if 1 < len(txt) <= 16 else "")
         if not nm:
@@ -949,7 +953,7 @@ def _game8_char_maps(html):
         link.setdefault(nm, m.group(1))
         if am:
             for itag in re.findall(r"<img\b[^>]*>", inner):
-                if re.search(r'alt="[^"]*?のアイコン"', itag):
+                if re.search(r'alt="[^"]*?(?:のアイコン|画像)"', itag):
                     img.setdefault(nm, _img_src(itag))
                     break
     return link, img
@@ -1000,7 +1004,7 @@ def game8_gacha_chars(html):
     cur, up = [], []
     for r in re.findall(r"(?is)<tr.*?</tr>", html):
         row = _clean(r)
-        pm = re.search(r"PUキャラ\s*([ァ-ヶーА-я・一-龠]{2,12})", row)
+        pm = re.search(r"PU(?:キャラ|[★☆]5)\s*([ァ-ヶーА-я・一-龠]{2,12})", row)
         if not pm:
             continue
         rng = _RANGE_RE.search(row)

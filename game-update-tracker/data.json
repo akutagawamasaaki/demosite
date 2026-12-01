@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:24:06+09:00",
+  "updated_at": "2026-12-01T12:24:17+09:00",
   "games": [
     {
       "id": "genshin",
@@ -1717,6 +1717,142 @@
         }
       ],
       "fetched_at": "2026-12-01T10:24:06+09:00",
+      "error": null
+    },
+    {
+      "id": "azurpromilia",
+      "name": "アズールプロミリア",
+      "short": "アズプロ",
+      "operator": "Manjuu / Yostar",
+      "status": "live",
+      "provider": "game8",
+      "url": "https://game8.jp/azurpromilia",
+      "gamsgo": null,
+      "tier_url": "https://game8.jp/azurpromilia/844719",
+      "next_date_url": "https://game8.jp/azurpromilia/847880",
+      "gacha_url": "https://game8.jp/azurpromilia/847880",
+      "version": "",
+      "summary": "",
+      "release_date": "12/17",
+      "next_version": "",
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://game8.jp/azurpromilia/847880",
+      "new_characters": [
+        {
+          "name": "塗山小玉",
+          "img": "https://img.game8.jp/13268116/c5c4c79218f2a3506f19309ef43f3d60.webp/show",
+          "url": "https://game8.jp/azurpromilia/846241"
+        }
+      ],
+      "leak_characters": [],
+      "leak_url": "",
+      "char_links": {
+        "最強キャラ": "https://game8.jp/azurpromilia/844719",
+        "リセマラ": "https://game8.jp/azurpromilia/844745",
+        "ガチャ": "https://game8.jp/azurpromilia/845667",
+        "ストーリー": "https://game8.jp/azurpromilia/845665",
+        "アニマ": "https://game8.jp/azurpromilia/846764",
+        "キボ図鑑": "https://game8.jp/azurpromilia/844653",
+        "序盤の進め方": "https://game8.jp/azurpromilia/846240",
+        "マップ": "https://game8.jp/azurpromilia/846075",
+        "塗山小玉": "https://game8.jp/azurpromilia/846241",
+        "メイプル": "https://game8.jp/azurpromilia/846262",
+        "主人公": "https://game8.jp/azurpromilia/846253",
+        "メーツァ": "https://game8.jp/azurpromilia/846242",
+        "アニス": "https://game8.jp/azurpromilia/846263",
+        "シャル": "https://game8.jp/azurpromilia/846247",
+        "アビィ": "https://game8.jp/azurpromilia/846248",
+        "ルルカ": "https://game8.jp/azurpromilia/846246",
+        "4": "https://game8.jp/azurpromilia/847894",
+        "増幅": "https://game8.jp/azurpromilia/847908",
+        "5": "https://game8.jp/azurpromilia/847893",
+        "猛攻": "https://game8.jp/azurpromilia/847907",
+        "ルビーナ": "https://game8.jp/azurpromilia/846249",
+        "爆発": "https://game8.jp/azurpromilia/847905",
+        "モーレン": "https://game8.jp/azurpromilia/846244",
+        "支援": "https://game8.jp/azurpromilia/847909",
+        "リリィ": "https://game8.jp/azurpromilia/846258",
+        "蘭香子": "https://game8.jp/azurpromilia/846250",
+        "ミィティ": "https://game8.jp/azurpromilia/846259",
+        "寒悠悠": "https://game8.jp/azurpromilia/846257",
+        "テララ": "https://game8.jp/azurpromilia/846255",
+        "ペイペイ": "https://game8.jp/azurpromilia/846252",
+        "カタル": "https://game8.jp/azurpromilia/846261",
+        "ポンポン": "https://game8.jp/azurpromilia/846260",
+        "キャスベル": "https://game8.jp/azurpromilia/846251",
+        "破壊": "https://game8.jp/azurpromilia/847906",
+        "ファランタ": "https://game8.jp/azurpromilia/846245",
+        "シンフォーリア": "https://game8.jp/azurpromilia/846256",
+        "ノノ": "https://game8.jp/azurpromilia/846254",
+        "火": "https://game8.jp/azurpromilia/847895",
+        "水": "https://game8.jp/azurpromilia/847896",
+        "風": "https://game8.jp/azurpromilia/847897",
+        "地": "https://game8.jp/azurpromilia/847898",
+        "氷": "https://game8.jp/azurpromilia/847899",
+        "雷": "https://game8.jp/azurpromilia/847900",
+        "木": "https://game8.jp/azurpromilia/847901",
+        "光": "https://game8.jp/azurpromilia/847902",
+        "闇": "https://game8.jp/azurpromilia/847903",
+        "無": "https://game8.jp/azurpromilia/847904"
+      },
+      "banner_chars": [
+        "塗山小玉"
+      ],
+      "tier": [
+        {
+          "rank": "SS",
+          "chars": [
+            "主人公",
+            "塗山小玉"
+          ]
+        },
+        {
+          "rank": "S",
+          "chars": [
+            "ルビーナ",
+            "シャル",
+            "モーレン",
+            "メーツァ"
+          ]
+        },
+        {
+          "rank": "A",
+          "chars": [
+            "リリィ",
+            "蘭香子",
+            "ルルカ"
+          ]
+        },
+        {
+          "rank": "B",
+          "chars": [
+            "アニス",
+            "メイプル",
+            "ミィティ",
+            "寒悠悠",
+            "テララ",
+            "ペイペイ"
+          ]
+        },
+        {
+          "rank": "C",
+          "chars": [
+            "カタル",
+            "ポンポン",
+            "キャスベル",
+            "アビィ",
+            "ファランタ"
+          ]
+        },
+        {
+          "rank": "D",
+          "chars": [
+            "シンフォーリア",
+            "ノノ"
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-01T12:24:17+09:00",
       "error": null
     }
   ]
