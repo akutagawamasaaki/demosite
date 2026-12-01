@@ -67,10 +67,9 @@
   .src:hover{text-decoration:underline;}
   .errmsg{font-size:11.5px; color:#c0271e;}
   .tier{border-top:1px solid var(--spectrum-gray-200,#e1e1e1); margin-top:2px;}
-  .tier-toggle{width:100%; text-align:left; border:none; background:none; padding:10px 0 2px; font-size:12.5px; font-weight:700; color:#0070cc; cursor:pointer; font-family:inherit;}
-  .tier-toggle:hover{text-decoration:underline;}
+  .tier-title{display:block; padding:10px 0 2px; font-size:12.5px; font-weight:700; color:#0070cc; text-decoration:none;}
+  a.tier-title:hover{text-decoration:underline;}
   .tier-body{display:flex; flex-direction:column; gap:6px; padding:6px 0 2px;}
-  .tier-body[hidden]{display:none;}
   .tier-row{display:flex; gap:8px; align-items:baseline;}
   .tier-rank{flex-shrink:0; min-width:32px; text-align:center; font-size:11px; font-weight:800; color:#fff; background:var(--spectrum-gray-700,#4b4b4b); border-radius:4px; padding:2px 4px;}
   .tier-rank.ss{background:#c0271e;}
@@ -1851,8 +1850,10 @@ function cardHTML(g){
     return links[n] ? `<a class="lk tlink" href="${esc(links[n])}" target="_blank" rel="noopener">${t}</a>` : t;
   };
   const tier = (g.tier && g.tier.length)
-    ? `<div class="tier"><button class="tier-toggle" type="button" data-src="${esc(g.tier_url||'')}">最強キャラランキング ▼</button>`
-      + `<div class="tier-body" hidden>`
+    ? `<div class="tier">` + (g.tier_url
+        ? `<a class="tier-title" href="${esc(g.tier_url)}" target="_blank" rel="noopener">最強キャラランキング</a>`
+        : `<div class="tier-title">最強キャラランキング</div>`)
+      + `<div class="tier-body">`
       + g.tier.map((t,ri) => `<div class="tier-row"><span class="tier-rank ${ri===0?'ss':''}">${esc(t.rank)}</span><span class="tier-names">${t.chars.map(nm).join('、')}</span></div>`).join('')
       + `</div></div>`
     : '';
@@ -1903,23 +1904,7 @@ async function refreshAll(){
   grid.style.opacity = 1; btn.textContent = 'すべて更新'; btn.disabled = false;
 }
 document.getElementById('refreshAll').addEventListener('click', refreshAll);
-function openWin(url){
-  if(!url) return;
-  // リンクは別タブで開く。
-  window.open(url, '_blank', 'noopener');
-}
-grid.addEventListener('click', e => {
-  // リンク（a.lk）は target="_blank" で別タブ遷移するので横取りしない。
-  const b = e.target.closest('.tier-toggle');
-  if(!b) return;
-  const body = b.nextElementSibling;
-  if(body.hasAttribute('hidden')){
-    body.removeAttribute('hidden'); b.textContent = '最強キャラランキング ▲';
-    openWin(b.dataset.src);
-  } else {
-    body.setAttribute('hidden',''); b.textContent = '最強キャラランキング ▼';
-  }
-});
+
 probe();
 </script>
 </body>
