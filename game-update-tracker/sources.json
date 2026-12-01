@@ -6,7 +6,7 @@
     "operator": "HoYoverse",
     "status": "live",
     "url": "https://gamewith.jp/genshin/article/show/231675",
-    "gamsgo": "https://www.gamsgo.com/ja/blog/genshin-impact-leaks",
+    "gamsgo": null,
     "tier_url": "https://gamewith.jp/genshin/article/show/230360",
     "gacha_url": "https://gamewith.jp/genshin/article/show/230395",
     "next_date_url": "https://gamewith.jp/genshin/article/show/230395"
@@ -18,7 +18,7 @@
     "operator": "HoYoverse",
     "status": "live",
     "url": "https://gamewith.jp/houkaistarrail/article/show/402987",
-    "gamsgo": "https://www.gamsgo.com/ja/blog/hsr-leaks",
+    "gamsgo": null,
     "tier_url": "https://gamewith.jp/houkaistarrail/article/show/387751",
     "next_date_url": "https://gamewith.jp/houkaistarrail/article/show/396229"
   },
@@ -29,7 +29,7 @@
     "operator": "HoYoverse",
     "status": "live",
     "url": "https://gamewith.jp/zenless/457857",
-    "gamsgo": "https://www.gamsgo.com/ja/blog/zzz-leaks",
+    "gamsgo": null,
     "tier_url": "https://gamewith.jp/zenless/452245",
     "next_date_url": "https://gamewith.jp/zenless/452250"
   },
@@ -40,7 +40,7 @@
     "operator": "Kuro Games",
     "status": "live",
     "url": "https://gamewith.jp/wutheringwaves/456100",
-    "gamsgo": "https://www.gamsgo.com/ja/blog/wuthering-waves-leaks",
+    "gamsgo": null,
     "tier_url": "https://gamewith.jp/wutheringwaves/449542",
     "next_date_url": "https://gamewith.jp/wutheringwaves/451154"
   },
@@ -52,7 +52,7 @@
     "status": "live",
     "provider": "game8",
     "url": "https://game8.jp/arknights-endfield",
-    "gamsgo": "https://www.gamsgo.com/ja/blog/arknights-endfield-leaks",
+    "gamsgo": null,
     "ver_hint": "1.3",
     "tier_url": "https://game8.jp/arknights-endfield/681585",
     "next_date_url": "https://game8.jp/arknights-endfield/758224",
@@ -65,7 +65,7 @@
     "operator": "Hotta Studio",
     "status": "live",
     "url": "https://gamewith.jp/nte/560488",
-    "gamsgo": "https://www.gamsgo.com/ja/blog/nte-leaks",
+    "gamsgo": null,
     "tier_url": "https://gamewith.jp/nte/555589",
     "next_date_url": "https://gamewith.jp/nte/556586",
     "gacha_url": "https://gamewith.jp/nte/556586"

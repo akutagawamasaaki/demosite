@@ -1236,10 +1236,21 @@ def load_sources():
         return json.load(f)
 
 
+def _clear_leaks(game):
+    """旧キャッシュを読み込んだ場合も、リーク情報を復活させない。"""
+    game = {**game, "gamsgo": None, "leak_characters": [], "leak_url": ""}
+    if "gamsgo" in game.get("date_source", "") or "リーク" in game.get("date_source", ""):
+        game.update(release_date="未定", next_version="", date_source="",
+                    date_url=game.get("gacha_url") or game.get("next_date_url") or game.get("url", ""))
+    return game
+
+
 def load_data():
     if os.path.exists(DATA_PATH):
         with open(DATA_PATH, encoding="utf-8") as f:
-            return json.load(f)
+            data = json.load(f)
+        data["games"] = [_clear_leaks(game) for game in data["games"]]
+        return data
     # 雛形（未取得状態）
     games = []
     for s in load_sources():
@@ -1266,12 +1277,14 @@ def now_iso():
 def refresh_one(source, prev=None):
     """1タイトルを取得・解析し、ソース情報とマージした辞書を返す。
 
-    次バージョンの予定日は GameWith のスケジュール表を優先し、
-    無ければ gamsgo のリーク記事を参照する。出典は date_source に保持する。
+    次バージョンの予定日は攻略サイトのスケジュール表・PU終了日を参照する。
+    出典は date_source に保持する。
 
     取得に失敗した場合、前回の正常データ（prev）があればそれを保持し、
     エラーで上書きしない（クラウド実行時の 403 等で表示が壊れるのを防ぐ）。
     """
+    source = {**source, "gamsgo": None}
+    prev = _clear_leaks(prev) if prev else None
     g = dict(source)
     provider = source.get("provider", "gamewith")
     try:
@@ -1290,28 +1303,7 @@ def refresh_one(source, prev=None):
         cur = curm.group(1) if curm else source.get("ver_hint", "")
         next_ver, release, date_source, date_url = "", "未定", "", source["url"]
 
-        # リーク新キャラ（と配信予定日）を gamsgo から取得する。
-        # ゲーム名は alt 先頭から除去する対象として渡す（キャラ自体は除外しない）。
-        exclude = [source.get("name", ""), source.get("short", "")]
-        leak = None  # (next_version, date, url)
-        leak_chars = []  # gamsgo のリーク新キャラ（画像付き）
-        leak_url = ""    # リーク出典（gamsgo記事）URL
-        if source.get("gamsgo"):
-            try:
-                nv, rel, chars, used = resolve_gamsgo(source["gamsgo"], cur, exclude)
-            except Exception:  # noqa: BLE001
-                nv, rel, chars, used = None, None, [], source["gamsgo"]
-            leak_chars = chars
-            leak_url = source["gamsgo"]
-            if nv:
-                leak = (nv, rel, used)
-            # 取得が空（一時的な失敗・構造変化）なら、前回のリークを保持して消さない。
-            if not leak_chars and prev and prev.get("leak_characters"):
-                leak_chars = prev["leak_characters"]
-
-        # 配信予定日: GameWith に次回配信予定日があれば（暫定でも）それを採用。
-        # GameWith に次回日が無い場合のみ、リーク（gamsgo）を採用する。
-        # 優先順位: GameWith の次回予定日 → 現行PU終了日の予測 → リーク（gamsgo）
+        # 配信予定日は攻略サイトの次回日・現行PU終了日から取得する。
         pu = ""
         nd_html = None
         if source.get("next_date_url"):
@@ -1329,22 +1321,17 @@ def refresh_one(source, prev=None):
             date_source = "GameWith（暫定）"
         elif pu:
             release, date_source = pu, "予測（PU終了日）"
-        elif leak:
-            next_ver, release = leak[0], leak[1]
-            date_source = "gamsgo（リーク）"
         elif source.get("manual_date") and (lambda d: d and d >= datetime.now(JST).date())(_md_date(source["manual_date"])):
             # 手動指定日（過去日になったら使わない。マサに更新依頼する運用）。
             release, date_source = source["manual_date"], "手動（予測）"
-        # 次回配信予定リンクは常に GameWith ページへ（リーク=gamsgo には向けない）。
+        # 次回配信予定リンクは攻略サイトへ。
         # 優先: ガチャスケジュール → 次回日ページ → 更新まとめページ。
         date_url = source.get("gacha_url") or source.get("next_date_url") or source["url"]
 
-        # リークから武器・イベント等の非キャラ（ジャンク）を最終除外する。
-        leak_chars = [c for c in leak_chars if not _PORTRAIT_JUNK.search(c.get("name", ""))]
         g.update({"release_date": release, "next_version": next_ver,
                   "date_source": date_source, "date_url": date_url,
-                  "new_characters": new_chars, "leak_characters": _dedup_chars(leak_chars),
-                  "leak_url": leak_url, "char_links": {},
+                  "new_characters": new_chars, "leak_characters": [],
+                  "leak_url": "", "char_links": {},
                   "gacha_url": source.get("gacha_url") or source.get("next_date_url") or ""})
 
         # 最強キャラランキング（tier_url がある場合のみ）。
@@ -1386,7 +1373,7 @@ def refresh_one(source, prev=None):
                     link, img = _game8_char_maps(tier_html)
                     g["char_links"] = link
                     # キャラガチャ: game8 ガチャページの現行PUキャラ。サムネはランキングのアイコン →
-                    # ガチャページのアイコン → リーク(gamsgo)立ち絵、の順で補完。
+                    # ガチャページのアイコンの順で補完。
                     names, gimg = [], {}
                     if source.get("gacha_url"):
                         try:
@@ -1395,10 +1382,9 @@ def refresh_one(source, prev=None):
                             gimg = _game8_icon_map(gh)
                         except Exception:  # noqa: BLE001
                             names = []
-                    limg = {c["name"]: c["img"] for c in leak_chars if c.get("img")}
                     g["new_characters"] = [
                         {"name": n,
-                         "img": _match_img(n, img) or _match_img(n, gimg) or _match_img(n, limg),
+                         "img": _match_img(n, img) or _match_img(n, gimg),
                          "url": _match_img(n, link)} for n in names]
                     # キャラガチャのキャラをランキングで赤字にする。
                     g["banner_chars"] = list(names)
@@ -1434,15 +1420,12 @@ def refresh_one(source, prev=None):
                             timg.setdefault(alias, timg[canonical])
                         tlink.setdefault(alias, tlink[canonical])
                     g["char_links"] = tlink
-                    # サムネはティアページ優先。未実装の新キャラ（例: サンドローネ）で
-                    # ティアに無い場合は、リーク(gamsgo)の立ち絵で補完する。
-                    limg = {c["name"]: c["img"] for c in leak_chars if c.get("img")}
+                    # サムネはランキング優先。無い場合は攻略サイトのページ画像で補完する。
                     page_images = _img_map(nd_html) if nd_html else {}
                     if names:
                         g["banner_chars"] = list(dict.fromkeys(list(names) + g.get("banner_chars", [])))
                     g["new_characters"] = [{"name": n,
-                                            "img": _match_img(n, timg) or _match_img(n, limg)
-                                                   or _match_img(n, page_images),
+                                            "img": _match_img(n, timg) or _match_img(n, page_images),
                                             "url": _match_img(n, tlink) or seclink.get(n)} for n in names]
             except Exception:  # noqa: BLE001
                 tier = []
@@ -1457,12 +1440,11 @@ def refresh_one(source, prev=None):
         # GameWith のティアウィジェットは JS 描画/Cloudflare で空HTMLになる事があり、
         # そのまま上書きするとランキング等が消えてしまうため。
         if prev:
-            for key in ("tier", "char_links", "banner_chars", "new_characters", "leak_characters"):
+            for key in ("tier", "char_links", "banner_chars", "new_characters"):
                 if not g.get(key) and prev.get(key):
                     g[key] = prev[key]
             if not g.get("tier_url") and prev.get("tier_url"):
                 g["tier_url"] = prev["tier_url"]
-            g["leak_url"] = source.get("gamsgo") or ""
 
         g["fetched_at"] = now_iso()
         g["error"] = None
@@ -1472,7 +1454,6 @@ def refresh_one(source, prev=None):
         if prev and not prev.get("error") and prev.get("release_date") not in (None, "", "未定"):
             g = dict(prev)
             g.update({k: source[k] for k in source})  # ソース定義は最新に追従
-            g["leak_url"] = source.get("gamsgo") or ""
             g["error"] = err
             g["stale_since"] = prev.get("fetched_at")
             return g

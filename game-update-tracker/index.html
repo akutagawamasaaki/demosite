@@ -81,8 +81,6 @@
   .tier-rank.ss{background:#c0271e;}
   .tier-names{font-size:11.5px; color:var(--spectrum-gray-800,#2c2c2c); line-height:1.55;}
   .tier-names .hot{color:#c0271e; font-weight:700;}
-  .leak{margin-top:2px;}
-  .leak .chars-h{color:#c0271e;}
   a.rdate.lk{text-decoration:none; cursor:pointer;}
   a.rdate.lk:hover{text-decoration:underline;}
   .char a.cn{color:#0070cc; text-decoration:none;}
@@ -156,12 +154,6 @@ function cardHTML(g){
     ? `<a class="chars-h lk" href="${esc(g.gacha_url)}" target="_blank" rel="noopener">キャラガチャ</a>`
     : `<div class="chars-h">キャラガチャ</div>`;
   const newSec = `<div class="chars-sec">${gachaHead}${charsBlock(g.new_characters)}</div>`;
-  const leakHead = g.leak_url
-    ? `<a class="chars-h lk" href="${esc(g.leak_url)}" target="_blank" rel="noopener">リーク（新キャラ）</a>`
-    : `<div class="chars-h">リーク（新キャラ）</div>`;
-  const leakSec = g.gamsgo
-    ? `<div class="chars-sec leak">${leakHead}${charsBlock(g.leak_characters, g.leak_url)}</div>`
-    : '';
   const err = g.error ? `<div class="errmsg">取得エラー: ${esc(g.error)}</div>` : '';
   return `
   <div class="card${g.error?' err':''}" id="g-${g.id}" data-id="${g.id}">
@@ -169,7 +161,6 @@ function cardHTML(g){
     <div class="release"><span class="rlabel">次回配信予定</span>${rdate}</div>
     ${newSec}
     ${tier}
-    ${leakSec}
     ${err}
   </div>`;
 }

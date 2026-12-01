@@ -126,6 +126,36 @@ class Game8TierTests(unittest.TestCase):
 
 
 class LeakAndThumbnailTests(unittest.TestCase):
+    def test_refresh_does_not_fetch_or_restore_leaks(self):
+        source = {"id": "old", "name": "旧データ", "short": "旧",
+                  "url": "news", "gamsgo": "https://www.gamsgo.com/old-leaks"}
+        prev = {**source, "release_date": "12/3", "date_source": "予測（PU終了日）",
+                "leak_url": source["gamsgo"], "leak_characters": [{"name": "リークキャラ"}],
+                "new_characters": [{"name": "開催中キャラ"}], "tier": [{"rank": "SS", "chars": ["開催中キャラ"]}],
+                "fetched_at": "2026-12-01", "error": None}
+        for fail in (False, True):
+            with (
+                self.subTest(fail=fail),
+                patch.object(server, "http_get", side_effect=OSError("offline") if fail else None,
+                             return_value=""),
+                patch.object(server, "resolve_gamsgo") as resolve,
+            ):
+                game = server.refresh_one(source, prev)
+                resolve.assert_not_called()
+                self.assertIsNone(game["gamsgo"])
+                self.assertEqual(game["leak_characters"], [])
+                self.assertEqual(game["leak_url"], "")
+                self.assertEqual(game["new_characters"], prev["new_characters"])
+                self.assertEqual(game["tier"], prev["tier"])
+
+    def test_old_leak_date_is_removed(self):
+        game = server._clear_leaks({"release_date": "12/10", "next_version": "9.9",
+                                   "date_source": "gamsgo（リーク）", "gacha_url": "schedule"})
+        self.assertEqual(game["release_date"], "未定")
+        self.assertEqual(game["next_version"], "")
+        self.assertEqual(game["date_source"], "")
+        self.assertEqual(game["date_url"], "schedule")
+
     def test_p5x_pickup_aliases_use_tier_icons_and_links(self):
         source = {"id": "p5x", "name": "P5X", "short": "P5X",
                   "url": "news", "next_date_url": "schedule", "tier_url": "tier"}
