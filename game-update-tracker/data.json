@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:48:33+09:00",
+  "updated_at": "2026-12-02T10:35:02+09:00",
   "games": [
     {
       "id": "genshin",
@@ -244,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:23:48+09:00",
+      "fetched_at": "2026-12-02T10:34:42+09:00",
       "error": null
     },
     {
@@ -463,7 +463,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:23:50+09:00",
+      "fetched_at": "2026-12-02T10:34:44+09:00",
       "error": null
     },
     {
@@ -478,20 +478,20 @@
       "next_date_url": "https://gamewith.jp/zenless/452250",
       "version": "Ver.3.4",
       "summary": "ゼンレスゾーンゼロ(ゼンゼロ/ZZZ)のアプデ(アップデート)最新情報まとめです。Ver.3.4予告番組で判明したゼンゼロアップデート内容について掲載しています。アプデ/予告番組/生放送ゼンゼロの確認にお役立て下さい。",
-      "release_date": "12/1",
+      "release_date": "1/12",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/zenless/452250",
       "new_characters": [
         {
-          "name": "セヴェリアン",
-          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara62.png",
-          "url": "https://gamewith.jp/zenless/560560"
+          "name": "サンブリンガー",
+          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara_ex13.png",
+          "url": null
         },
         {
-          "name": "ノルムー",
-          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara55.png",
-          "url": "https://gamewith.jp/zenless/550733"
+          "name": "ロビン",
+          "img": "https://img.gamewith.jp/img/a66e1161e1014045952e15149268c727.png",
+          "url": null
         }
       ],
       "leak_characters": [],
@@ -562,8 +562,9 @@
       },
       "gacha_url": "https://gamewith.jp/zenless/452250",
       "banner_chars": [
-        "セヴェリアン",
-        "ノルムー"
+        "サンブリンガー",
+        "ロビン",
+        "セヴェリアン"
       ],
       "tier": [
         {
@@ -618,7 +619,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:23:52+09:00",
+      "fetched_at": "2026-12-02T10:34:45+09:00",
       "error": null
     },
     {
@@ -775,7 +776,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:23:54+09:00",
+      "fetched_at": "2026-12-02T10:34:47+09:00",
       "error": null
     },
     {
@@ -800,12 +801,12 @@
       "new_characters": [
         {
           "name": "ケー",
-          "img": "https://img.game8.jp/13261650/f37304284e2bf9efb4d599cb412ee9d4.webp/original",
+          "img": "https://img.game8.jp/13240989/a8299127b4146fb97843ed37a83da7ae.webp/original",
           "url": "https://game8.jp/arknights-endfield/844563"
         },
         {
           "name": "ギルベルタ",
-          "img": "https://img.game8.jp/12379701/4afcbef4c2b1dc6bb3171694bd9f0c4a.webp/show",
+          "img": "https://img.game8.jp/12379701/4afcbef4c2b1dc6bb3171694bd9f0c4a.webp/original",
           "url": "https://game8.jp/arknights-endfield/687523"
         }
       ],
@@ -937,7 +938,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:23:57+09:00",
+      "fetched_at": "2026-12-02T10:34:49+09:00",
       "error": null
     },
     {
@@ -953,25 +954,26 @@
       "gacha_url": "https://gamewith.jp/nte/556586",
       "version": "Ver.1.5",
       "summary": "NTEのアップデート最新情報まとめです。NTEアプデの日付や時間、補填内容やアプデ内容などを掲載。NTE(ネバエバ)のアップデート情報の確認にお役立て下さい。",
-      "release_date": "12/2",
+      "release_date": "12/23",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/nte/556586",
       "new_characters": [
         {
-          "name": "イェルム",
-          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_25.png",
-          "url": "https://gamewith.jp/nte/586763"
+          "name": "Exe",
+          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_26.png",
+          "url": "https://gamewith.jp/nte/590481"
         },
         {
-          "name": "真紅",
-          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_19.png",
-          "url": "https://gamewith.jp/nte/562926"
+          "name": "カオス",
+          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_18.png",
+          "url": "https://gamewith.jp/nte/561676"
         }
       ],
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
+        "Exe": "https://gamewith.jp/nte/590481",
         "イェルム": "https://gamewith.jp/nte/586763",
         "明音凛": "https://gamewith.jp/nte/573344",
         "クロバネ": "https://gamewith.jp/nte/573339",
@@ -999,13 +1001,15 @@
         "異能者・零": "https://gamewith.jp/nte/555725"
       },
       "banner_chars": [
-        "イェルム",
-        "真紅"
+        "Exe",
+        "カオス",
+        "イェルム"
       ],
       "tier": [
         {
           "rank": "SS",
           "chars": [
+            "Exe",
             "イェルム",
             "明音凛",
             "クロバネ",
@@ -1044,7 +1048,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:23:59+09:00",
+      "fetched_at": "2026-12-02T10:34:51+09:00",
       "error": null
     },
     {
@@ -1189,8 +1193,7 @@
             "美波・ビーチフラワー",
             "初音ミク",
             "結城理",
-            "長尾愛歌",
-            "喜多川祐介"
+            "長尾愛歌"
           ]
         },
         {
@@ -1209,7 +1212,8 @@
             "佐倉双葉",
             "朋子・ピーチサマー",
             "坂井綾香",
-            "椎名悠美"
+            "椎名悠美",
+            "喜多川祐介"
           ]
         },
         {
@@ -1234,7 +1238,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:24:00+09:00",
+      "fetched_at": "2026-12-02T10:34:52+09:00",
       "error": null
     },
     {
@@ -1399,7 +1403,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T10:24:04+09:00",
+      "fetched_at": "2026-12-02T10:34:57+09:00",
       "error": null
     },
     {
@@ -1567,7 +1571,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T14:22:13+09:00",
+      "fetched_at": "2026-12-02T10:34:59+09:00",
       "error": null
     },
     {
@@ -1703,7 +1707,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-01T12:24:17+09:00",
+      "fetched_at": "2026-12-02T10:35:01+09:00",
       "error": null
     }
   ]
