@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:33:14+09:00",
+  "updated_at": "2026-12-04T16:36:46+09:00",
   "games": [
     {
       "id": "genshin",
@@ -244,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:32:57+09:00",
+      "fetched_at": "2026-12-04T16:36:29+09:00",
       "error": null
     },
     {
@@ -463,7 +463,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:32:59+09:00",
+      "fetched_at": "2026-12-04T16:36:30+09:00",
       "error": null
     },
     {
@@ -503,20 +503,20 @@
         "レミエール": "https://gamewith.jp/zenless/550725",
         "サンブリンガー": "https://gamewith.jp/zenless/560579",
         "儀玄": "https://gamewith.jp/zenless/493803",
-        "フィオニー": "https://gamewith.jp/zenless/560630",
+        "セヴェリアン": "https://gamewith.jp/zenless/560560",
         "ノルムー": "https://gamewith.jp/zenless/550733",
         "千夏": "https://gamewith.jp/zenless/538067",
-        "柚葉": "https://gamewith.jp/zenless/502024",
         "リュシア": "https://gamewith.jp/zenless/514875",
         "ロクシー": "https://gamewith.jp/zenless/560618",
         "クラレッタ": "https://gamewith.jp/zenless/560588",
         "アリア": "https://gamewith.jp/zenless/538068",
+        "シグリッド": "https://gamewith.jp/zenless/560635",
+        "柚葉": "https://gamewith.jp/zenless/502024",
+        "ロビン": "https://gamewith.jp/zenless/582696",
         "南宮羽": "https://gamewith.jp/zenless/544884",
+        "フィオニー": "https://gamewith.jp/zenless/560630",
         "シーシィア": "https://gamewith.jp/zenless/545038",
         "プロメイア": "https://gamewith.jp/zenless/551847",
-        "ロビン": "https://gamewith.jp/zenless/582696",
-        "シグリッド": "https://gamewith.jp/zenless/560635",
-        "セヴェリアン": "https://gamewith.jp/zenless/560560",
         "S・ビリー": "https://gamewith.jp/zenless/551848",
         "星見雅": "https://gamewith.jp/zenless/456806",
         "アストラ": "https://gamewith.jp/zenless/478723",
@@ -526,12 +526,12 @@
         "イドリー": "https://gamewith.jp/zenless/514877",
         "シード": "https://gamewith.jp/zenless/511371",
         "アリス": "https://gamewith.jp/zenless/502052",
+        "橘福福": "https://gamewith.jp/zenless/493825",
         "ビビアン": "https://gamewith.jp/zenless/488727",
         "トリガー": "https://gamewith.jp/zenless/482972",
         "ライト": "https://gamewith.jp/zenless/464584",
         "ジェーン": "https://gamewith.jp/zenless/457229",
         "オルペウス": "https://gamewith.jp/zenless/511491",
-        "橘福福": "https://gamewith.jp/zenless/493825",
         "0号アンビー": "https://gamewith.jp/zenless/482934",
         "イヴリン": "https://gamewith.jp/zenless/478773",
         "柳": "https://gamewith.jp/zenless/464499",
@@ -541,17 +541,17 @@
         "ヒューゴ": "https://gamewith.jp/zenless/489300",
         "シーザー": "https://gamewith.jp/zenless/459484",
         "悠真": "https://gamewith.jp/zenless/457556",
+        "ルーシー": "https://gamewith.jp/zenless/455321",
         "エレン": "https://gamewith.jp/zenless/455323",
         "リナ": "https://gamewith.jp/zenless/455325",
         "蒼角": "https://gamewith.jp/zenless/455327",
+        "グレース": "https://gamewith.jp/zenless/455330",
         "クレタ": "https://gamewith.jp/zenless/455332",
         "猫又": "https://gamewith.jp/zenless/455333",
         "ニコ": "https://gamewith.jp/zenless/455336",
         "青衣": "https://gamewith.jp/zenless/456216",
-        "ルーシー": "https://gamewith.jp/zenless/455321",
         "朱鳶": "https://gamewith.jp/zenless/455322",
         "11号": "https://gamewith.jp/zenless/455328",
-        "グレース": "https://gamewith.jp/zenless/455330",
         "潘引壺": "https://gamewith.jp/zenless/495253",
         "プルクラ": "https://gamewith.jp/zenless/482935",
         "セス": "https://gamewith.jp/zenless/457153",
@@ -582,25 +582,25 @@
           "rank": "SS",
           "chars": [
             "儀玄",
-            "フィオニー",
+            "セヴェリアン",
             "ノルムー",
             "千夏",
-            "柚葉",
             "リュシア",
             "ロクシー",
             "クラレッタ",
             "アリア",
-            "南宮羽",
-            "シーシィア"
+            "シグリッド"
           ]
         },
         {
           "rank": "S",
           "chars": [
-            "プロメイア",
+            "柚葉",
             "ロビン",
-            "シグリッド",
-            "セヴェリアン",
+            "南宮羽",
+            "フィオニー",
+            "シーシィア",
+            "プロメイア",
             "S・ビリー",
             "星見雅",
             "アストラ"
@@ -615,6 +615,7 @@
             "イドリー",
             "シード",
             "アリス",
+            "橘福福",
             "ビビアン",
             "トリガー",
             "ライト",
@@ -622,7 +623,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:01+09:00",
+      "fetched_at": "2026-12-04T16:36:32+09:00",
       "error": null
     },
     {
@@ -779,7 +780,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:02+09:00",
+      "fetched_at": "2026-12-04T16:36:33+09:00",
       "error": null
     },
     {
@@ -941,7 +942,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:04+09:00",
+      "fetched_at": "2026-12-04T16:36:35+09:00",
       "error": null
     },
     {
@@ -1051,7 +1052,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:06+09:00",
+      "fetched_at": "2026-12-04T16:36:37+09:00",
       "error": null
     },
     {
@@ -1240,7 +1241,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:07+09:00",
+      "fetched_at": "2026-12-04T16:36:38+09:00",
       "error": null
     },
     {
@@ -1389,7 +1390,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:10+09:00",
+      "fetched_at": "2026-12-04T16:36:43+09:00",
       "error": null
     },
     {
@@ -1405,15 +1406,15 @@
       "gacha_url": "https://gamewith.jp/trickcal/522382",
       "version": "",
       "summary": "トリッカルの最強キャラランキングです。トリッカル最強Tier表や強いキャラの評価などを掲載。トリッカル最強キャラランキングの参考にお役立てください。",
-      "release_date": "12/3",
+      "release_date": "12/17",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/trickcal/522382",
       "new_characters": [
         {
-          "name": "スピッキー(メイド)",
-          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_84.png",
-          "url": "https://gamewith.jp/trickcal/587851"
+          "name": "リオン",
+          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_85.png",
+          "url": "https://gamewith.jp/trickcal/590657"
         }
       ],
       "leak_characters": [],
@@ -1502,11 +1503,11 @@
         "レーテー": "https://gamewith.jp/trickcal/579577",
         "グウィン": "https://gamewith.jp/trickcal/583166",
         "ポラン": "https://gamewith.jp/trickcal/586299",
-        "スピッキー(メイド)": "https://gamewith.jp/trickcal/587851"
+        "スピッキー(メイド)": "https://gamewith.jp/trickcal/587851",
+        "リオン": "https://gamewith.jp/trickcal/590657"
       },
       "banner_chars": [
-        "スピッキー(メイド)",
-        "キャロット"
+        "リオン"
       ],
       "tier": [
         {
@@ -1557,7 +1558,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:12+09:00",
+      "fetched_at": "2026-12-04T16:36:45+09:00",
       "error": null
     },
     {
@@ -1595,6 +1596,7 @@
         "キボ図鑑": "https://game8.jp/azurpromilia/844653",
         "序盤の進め方": "https://game8.jp/azurpromilia/846240",
         "マップ": "https://game8.jp/azurpromilia/846075",
+        "源千代": "https://game8.jp/azurpromilia/851705",
         "塗山小玉": "https://game8.jp/azurpromilia/846241",
         "メイプル": "https://game8.jp/azurpromilia/846262",
         "主人公": "https://game8.jp/azurpromilia/846253",
@@ -1692,7 +1694,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T15:33:13+09:00",
+      "fetched_at": "2026-12-04T16:36:46+09:00",
       "error": null
     }
   ]
