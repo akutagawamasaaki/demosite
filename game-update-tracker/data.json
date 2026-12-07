@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:00:40+09:00",
+  "updated_at": "2026-12-07T15:55:43+09:00",
   "games": [
     {
       "id": "genshin",
@@ -244,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:17+09:00",
+      "fetched_at": "2026-12-07T15:55:23+09:00",
       "error": null
     },
     {
@@ -463,7 +463,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:19+09:00",
+      "fetched_at": "2026-12-07T15:55:25+09:00",
       "error": null
     },
     {
@@ -623,7 +623,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:21+09:00",
+      "fetched_at": "2026-12-07T15:55:26+09:00",
       "error": null
     },
     {
@@ -780,7 +780,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:22+09:00",
+      "fetched_at": "2026-12-07T15:55:28+09:00",
       "error": null
     },
     {
@@ -942,7 +942,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:24+09:00",
+      "fetched_at": "2026-12-07T15:55:29+09:00",
       "error": null
     },
     {
@@ -1052,7 +1052,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:26+09:00",
+      "fetched_at": "2026-12-07T15:55:31+09:00",
       "error": null
     },
     {
@@ -1068,7 +1068,7 @@
       "manual_date": "7/16",
       "version": "Ver.4.14",
       "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.4.14のアプデ内容・ロードマップ確認にお役立てください。",
-      "release_date": "12/10",
+      "release_date": "12/9",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/p5x",
@@ -1241,7 +1241,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:29+09:00",
+      "fetched_at": "2026-12-07T15:55:33+09:00",
       "error": null
     },
     {
@@ -1390,7 +1390,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:34+09:00",
+      "fetched_at": "2026-12-07T15:55:39+09:00",
       "error": null
     },
     {
@@ -1558,7 +1558,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:38+09:00",
+      "fetched_at": "2026-12-07T15:55:40+09:00",
       "error": null
     },
     {
@@ -1609,23 +1609,23 @@
         "増幅": "https://game8.jp/azurpromilia/847908",
         "5": "https://game8.jp/azurpromilia/847893",
         "猛攻": "https://game8.jp/azurpromilia/847907",
-        "ルビーナ": "https://game8.jp/azurpromilia/846249",
-        "爆発": "https://game8.jp/azurpromilia/847905",
-        "モーレン": "https://game8.jp/azurpromilia/846244",
-        "支援": "https://game8.jp/azurpromilia/847909",
-        "リリィ": "https://game8.jp/azurpromilia/846258",
-        "蘭香子": "https://game8.jp/azurpromilia/846250",
-        "ミィティ": "https://game8.jp/azurpromilia/846259",
-        "寒悠悠": "https://game8.jp/azurpromilia/846257",
-        "テララ": "https://game8.jp/azurpromilia/846255",
-        "ペイペイ": "https://game8.jp/azurpromilia/846252",
-        "カタル": "https://game8.jp/azurpromilia/846261",
-        "ポンポン": "https://game8.jp/azurpromilia/846260",
         "キャスベル": "https://game8.jp/azurpromilia/846251",
         "破壊": "https://game8.jp/azurpromilia/847906",
+        "ルビーナ": "https://game8.jp/azurpromilia/846249",
+        "爆発": "https://game8.jp/azurpromilia/847905",
+        "支援": "https://game8.jp/azurpromilia/847909",
+        "ミィティ": "https://game8.jp/azurpromilia/846259",
+        "寒悠悠": "https://game8.jp/azurpromilia/846257",
+        "ペイペイ": "https://game8.jp/azurpromilia/846252",
+        "蘭香子": "https://game8.jp/azurpromilia/846250",
         "ファランタ": "https://game8.jp/azurpromilia/846245",
-        "シンフォーリア": "https://game8.jp/azurpromilia/846256",
+        "モーレン": "https://game8.jp/azurpromilia/846244",
+        "カタル": "https://game8.jp/azurpromilia/846261",
+        "リリィ": "https://game8.jp/azurpromilia/846258",
+        "テララ": "https://game8.jp/azurpromilia/846255",
         "ノノ": "https://game8.jp/azurpromilia/846254",
+        "ポンポン": "https://game8.jp/azurpromilia/846260",
+        "シンフォーリア": "https://game8.jp/azurpromilia/846256",
         "火": "https://game8.jp/azurpromilia/847895",
         "水": "https://game8.jp/azurpromilia/847896",
         "風": "https://game8.jp/azurpromilia/847897",
@@ -1651,50 +1651,45 @@
         {
           "rank": "S",
           "chars": [
+            "キャスベル",
             "ルビーナ",
+            "アビィ",
             "シャル",
-            "モーレン",
+            "ルルカ",
             "メーツァ"
           ]
         },
         {
           "rank": "A",
           "chars": [
-            "リリィ",
+            "アニス",
+            "メイプル",
+            "ミィティ",
+            "寒悠悠",
+            "ペイペイ",
             "蘭香子",
-            "ルルカ"
+            "ファランタ",
+            "モーレン"
           ]
         },
         {
           "rank": "B",
           "chars": [
-            "アニス",
-            "メイプル",
-            "ミィティ",
-            "寒悠悠",
+            "カタル",
+            "リリィ",
             "テララ",
-            "ペイペイ"
+            "ノノ"
           ]
         },
         {
           "rank": "C",
           "chars": [
-            "カタル",
             "ポンポン",
-            "キャスベル",
-            "アビィ",
-            "ファランタ"
-          ]
-        },
-        {
-          "rank": "D",
-          "chars": [
-            "シンフォーリア",
-            "ノノ"
+            "シンフォーリア"
           ]
         }
       ],
-      "fetched_at": "2026-12-07T05:00:40+09:00",
+      "fetched_at": "2026-12-07T15:55:42+09:00",
       "error": null
     }
   ]
