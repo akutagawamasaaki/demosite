@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:24:32+09:00",
+  "updated_at": "2026-12-10T05:11:25+09:00",
   "games": [
     {
       "id": "genshin",
@@ -13,7 +13,7 @@
       "gacha_url": "https://gamewith.jp/genshin/article/show/230395",
       "next_date_url": "https://gamewith.jp/genshin/article/show/230395",
       "version": "Ver.7.3",
-      "summary": "原神(げんしん)のアプデ(アップデート)7.2内容まとめです。原神アプデ7.2がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
+      "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
       "release_date": "12/15",
       "next_version": "",
       "date_source": "予測（PU終了日）",
@@ -244,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:16+09:00",
+      "fetched_at": "2026-12-10T05:11:09+09:00",
       "error": null
     },
     {
@@ -463,7 +463,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:17+09:00",
+      "fetched_at": "2026-12-10T05:11:10+09:00",
       "error": null
     },
     {
@@ -623,7 +623,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:19+09:00",
+      "fetched_at": "2026-12-10T05:11:11+09:00",
       "error": null
     },
     {
@@ -780,7 +780,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:20+09:00",
+      "fetched_at": "2026-12-10T05:11:13+09:00",
       "error": null
     },
     {
@@ -942,7 +942,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:22+09:00",
+      "fetched_at": "2026-12-10T05:11:14+09:00",
       "error": null
     },
     {
@@ -1052,7 +1052,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:23+09:00",
+      "fetched_at": "2026-12-10T05:11:16+09:00",
       "error": null
     },
     {
@@ -1066,13 +1066,18 @@
       "tier_url": "https://gamewith.jp/p5x/504843",
       "next_date_url": "https://gamewith.jp/p5x",
       "manual_date": "7/16",
-      "version": "Ver.4.14",
-      "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.4.14のアプデ内容・ロードマップ確認にお役立てください。",
-      "release_date": "12/9",
+      "version": "Ver.5.0",
+      "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.5.0のアプデ内容・ロードマップ確認にお役立てください。",
+      "release_date": "12/10",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/p5x",
       "new_characters": [
+        {
+          "name": "暴走クローザー",
+          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_60.png?8?8",
+          "url": "https://gamewith.jp/p5x/592088"
+        },
         {
           "name": "伊織順平",
           "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_59.png?8?8",
@@ -1097,16 +1102,13 @@
           "name": "結城理",
           "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_45.png?8?8",
           "url": "https://gamewith.jp/p5x/560798"
-        },
-        {
-          "name": "水着モコ",
-          "img": null,
-          "url": null
         }
       ],
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
+        "平野亜蘭": "https://gamewith.jp/p5x/592173",
+        "素羽・生命欲の暴走": "https://gamewith.jp/p5x/592088",
         "伊織順平": "https://gamewith.jp/p5x/588761",
         "星輝・生命欲の暴走": "https://gamewith.jp/p5x/586554",
         "駿・生命欲の暴走": "https://gamewith.jp/p5x/586874",
@@ -1167,22 +1169,25 @@
         "ルフェル": "https://gamewith.jp/p5x/504841",
         "主人公": "https://gamewith.jp/p5x/504842",
         "ジュスカロ": "https://gamewith.jp/p5x/536679",
+        "暴走クローザー": "https://gamewith.jp/p5x/592088",
         "暴走ルーチェ": "https://gamewith.jp/p5x/586554",
         "暴走ソイ": "https://gamewith.jp/p5x/586874"
       },
       "gacha_url": "https://gamewith.jp/p5x",
       "banner_chars": [
+        "暴走クローザー",
         "伊織順平",
         "暴走ルーチェ",
         "暴走ソイ",
         "ジュスカロ",
         "結城理",
-        "水着モコ"
+        "平野亜蘭"
       ],
       "tier": [
         {
           "rank": "SS",
           "chars": [
+            "素羽・生命欲の暴走",
             "伊織順平",
             "星輝・生命欲の暴走",
             "駿・生命欲の暴走",
@@ -1195,7 +1200,6 @@
             "海夕・サマーウェーブ",
             "美波・ビーチフラワー",
             "初音ミク",
-            "結城理",
             "長尾愛歌"
           ]
         },
@@ -1204,6 +1208,7 @@
           "chars": [
             "真田明彦",
             "岳羽ゆかり",
+            "結城理",
             "明智吾郎",
             "芳澤かすみ",
             "瑤鈴・新春",
@@ -1233,6 +1238,7 @@
         {
           "rank": "A+",
           "chars": [
+            "平野亜蘭",
             "宮下美波",
             "YUI",
             "雨宮蓮",
@@ -1241,7 +1247,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:24+09:00",
+      "fetched_at": "2026-12-10T05:11:17+09:00",
       "error": null
     },
     {
@@ -1390,7 +1396,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:29+09:00",
+      "fetched_at": "2026-12-10T05:11:21+09:00",
       "error": null
     },
     {
@@ -1558,7 +1564,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:31+09:00",
+      "fetched_at": "2026-12-10T05:11:23+09:00",
       "error": null
     },
     {
@@ -1689,7 +1695,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-09T12:24:32+09:00",
+      "fetched_at": "2026-12-10T05:11:24+09:00",
       "error": null
     }
   ]
