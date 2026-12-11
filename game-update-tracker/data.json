@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:36:30+09:00",
+  "updated_at": "2026-12-11T17:58:58+09:00",
   "games": [
     {
       "id": "genshin",
@@ -244,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:13+09:00",
+      "fetched_at": "2026-12-11T17:58:36+09:00",
       "error": null
     },
     {
@@ -463,7 +463,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:14+09:00",
+      "fetched_at": "2026-12-11T17:58:39+09:00",
       "error": null
     },
     {
@@ -505,6 +505,7 @@
         "儀玄": "https://gamewith.jp/zenless/493803",
         "セヴェリアン": "https://gamewith.jp/zenless/560560",
         "ノルムー": "https://gamewith.jp/zenless/550733",
+        "フィオニー": "https://gamewith.jp/zenless/560630",
         "千夏": "https://gamewith.jp/zenless/538067",
         "リュシア": "https://gamewith.jp/zenless/514875",
         "ロクシー": "https://gamewith.jp/zenless/560618",
@@ -514,7 +515,6 @@
         "柚葉": "https://gamewith.jp/zenless/502024",
         "ロビン": "https://gamewith.jp/zenless/582696",
         "南宮羽": "https://gamewith.jp/zenless/544884",
-        "フィオニー": "https://gamewith.jp/zenless/560630",
         "シーシィア": "https://gamewith.jp/zenless/545038",
         "プロメイア": "https://gamewith.jp/zenless/551847",
         "S・ビリー": "https://gamewith.jp/zenless/551848",
@@ -584,6 +584,7 @@
             "儀玄",
             "セヴェリアン",
             "ノルムー",
+            "フィオニー",
             "千夏",
             "リュシア",
             "ロクシー",
@@ -598,7 +599,6 @@
             "柚葉",
             "ロビン",
             "南宮羽",
-            "フィオニー",
             "シーシィア",
             "プロメイア",
             "S・ビリー",
@@ -623,7 +623,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:15+09:00",
+      "fetched_at": "2026-12-11T17:58:40+09:00",
       "error": null
     },
     {
@@ -780,7 +780,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:16+09:00",
+      "fetched_at": "2026-12-11T17:58:42+09:00",
       "error": null
     },
     {
@@ -942,7 +942,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:19+09:00",
+      "fetched_at": "2026-12-11T17:58:44+09:00",
       "error": null
     },
     {
@@ -1052,7 +1052,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:20+09:00",
+      "fetched_at": "2026-12-11T17:58:46+09:00",
       "error": null
     },
     {
@@ -1219,7 +1219,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:21+09:00",
+      "fetched_at": "2026-12-11T17:58:47+09:00",
       "error": null
     },
     {
@@ -1368,7 +1368,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:26+09:00",
+      "fetched_at": "2026-12-11T17:58:52+09:00",
       "error": null
     },
     {
@@ -1554,7 +1554,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:28+09:00",
+      "fetched_at": "2026-12-11T17:58:55+09:00",
       "error": null
     },
     {
@@ -1685,7 +1685,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-10T22:36:29+09:00",
+      "fetched_at": "2026-12-11T17:58:57+09:00",
       "error": null
     }
   ]
