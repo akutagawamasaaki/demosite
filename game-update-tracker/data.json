@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:27:41+09:00",
+  "updated_at": "2026-12-15T18:42:28+09:00",
   "games": [
     {
       "id": "genshin",
@@ -14,20 +14,15 @@
       "next_date_url": "https://gamewith.jp/genshin/article/show/230395",
       "version": "Ver.7.3",
       "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
-      "release_date": "12/15",
+      "release_date": "未定",
       "next_version": "",
-      "date_source": "予測（PU終了日）",
+      "date_source": "",
       "date_url": "https://gamewith.jp/genshin/article/show/230395",
       "new_characters": [
         {
-          "name": "兹白",
-          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_121.png",
-          "url": "https://gamewith.jp/genshin/article/show/534265"
-        },
-        {
-          "name": "リンネア",
-          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_124.png",
-          "url": "https://gamewith.jp/genshin/article/show/547664"
+          "name": "アナスターシャ",
+          "img": "https://img.gamewith.jp/article/thumbnail/rectangle_s/595580.png?date=1797221220",
+          "url": null
         }
       ],
       "leak_characters": [],
@@ -164,6 +159,7 @@
         "カーヴェ": "https://gamewith.jp/genshin/article/show/370602"
       },
       "banner_chars": [
+        "アナスターシャ",
         "兹白",
         "リンネア"
       ],
@@ -244,7 +240,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:24+09:00",
+      "fetched_at": "2026-12-15T18:42:11+09:00",
       "error": null
     },
     {
@@ -257,7 +253,7 @@
       "gamsgo": null,
       "tier_url": "https://gamewith.jp/houkaistarrail/article/show/387751",
       "next_date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
-      "version": "Ver.4.7",
+      "version": "Ver.4.8",
       "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
       "release_date": "12/22",
       "next_version": "",
@@ -463,7 +459,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:25+09:00",
+      "fetched_at": "2026-12-15T18:42:12+09:00",
       "error": null
     },
     {
@@ -623,7 +619,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:26+09:00",
+      "fetched_at": "2026-12-15T18:42:14+09:00",
       "error": null
     },
     {
@@ -780,7 +776,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:28+09:00",
+      "fetched_at": "2026-12-15T18:42:15+09:00",
       "error": null
     },
     {
@@ -942,7 +938,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:31+09:00",
+      "fetched_at": "2026-12-15T18:42:17+09:00",
       "error": null
     },
     {
@@ -1052,7 +1048,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:32+09:00",
+      "fetched_at": "2026-12-15T18:42:18+09:00",
       "error": null
     },
     {
@@ -1219,7 +1215,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:34+09:00",
+      "fetched_at": "2026-12-15T18:42:19+09:00",
       "error": null
     },
     {
@@ -1368,7 +1364,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:37+09:00",
+      "fetched_at": "2026-12-15T18:42:25+09:00",
       "error": null
     },
     {
@@ -1554,7 +1550,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:39+09:00",
+      "fetched_at": "2026-12-15T18:42:26+09:00",
       "error": null
     },
     {
@@ -1685,7 +1681,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-14T16:27:41+09:00",
+      "fetched_at": "2026-12-15T18:42:28+09:00",
       "error": null
     }
   ]
