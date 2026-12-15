@@ -800,6 +800,40 @@ _RANGE_RE = re.compile(
     r"((?:\d{4}[年/／.])?\d{1,2}[/／月]\d{1,2})")
 
 
+def genshin_schedule_date(html):
+    """原神のおすすめ度表から次のガチャ開始日、または現行ガチャの終了日を返す。"""
+    today = datetime.now(JST).date()
+    starts, ends = [], []
+    for table in re.findall(r"(?is)<table\b.*?</table>", html):
+        if "おすすめ度" not in table:
+            continue
+        for row in re.findall(r"(?is)<tr\b.*?</tr>", table):
+            cells = [_clean(c) for c in re.findall(r"(?is)<td\b.*?</td>", row)]
+            if len(cells) < 2 or "ガチャ" not in cells[0] or re.search("武器|常設|集録", cells[0]):
+                continue
+            m = re.search(r"(\d{1,2})/(\d{1,2})\([日月火水木金土]\)\s*[~〜～]\s*"
+                          r"(\d{1,2})/(\d{1,2})\([日月火水木金土]\)", cells[1])
+            if not m:
+                continue
+            sm, sd, em, ed = map(int, m.groups())
+            year = today.year + (sm - today.month < -6) - (sm - today.month > 6)
+            try:
+                start = datetime(year, sm, sd).date()
+                end = datetime(year + (em < sm), em, ed).date()
+            except ValueError:
+                continue
+            if end < start:
+                continue
+            if today <= start:
+                starts.append(start)
+            elif today <= end:
+                ends.append(end)
+    if starts or ends:
+        day = min(starts or ends)
+        return f"{day.month}/{day.day}", "GameWith（ガチャ開始日）" if starts else "予測（PU終了日）"
+    return None
+
+
 def pu_end_date(html):
     """次回アップデートの予測日を取り出す。戻り値: "M/D"（無ければ ""）。
 
@@ -1316,9 +1350,12 @@ def refresh_one(source, prev=None):
         # ガチャの最新キャラはティアページの「最新キャラ」節から構成する（後段）。
         new_chars = []
 
+        schedule = genshin_schedule_date(nd_html) if source.get("id") == "genshin" and nd_html else None
         if gw_next:
             next_ver, release = gw_next
             date_source = "GameWith（暫定）"
+        elif schedule:
+            release, date_source = schedule
         elif pu:
             release, date_source = pu, "予測（PU終了日）"
         elif source.get("manual_date") and (lambda d: d and d >= datetime.now(JST).date())(_md_date(source["manual_date"])):

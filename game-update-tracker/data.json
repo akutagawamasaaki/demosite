@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:42:28+09:00",
+  "updated_at": "2026-12-15T23:50:15+09:00",
   "games": [
     {
       "id": "genshin",
@@ -14,9 +14,9 @@
       "next_date_url": "https://gamewith.jp/genshin/article/show/230395",
       "version": "Ver.7.3",
       "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
-      "release_date": "未定",
+      "release_date": "12/16",
       "next_version": "",
-      "date_source": "",
+      "date_source": "GameWith（ガチャ開始日）",
       "date_url": "https://gamewith.jp/genshin/article/show/230395",
       "new_characters": [
         {
@@ -240,7 +240,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-15T18:42:11+09:00",
+      "fetched_at": "2026-12-15T23:49:48+09:00",
       "error": null
     },
     {

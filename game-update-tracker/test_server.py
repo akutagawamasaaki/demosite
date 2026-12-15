@@ -12,6 +12,19 @@ class FixedDateTime(datetime):
 
 
 class GachaScheduleTests(unittest.TestCase):
+    def test_genshin_schedule_before_and_across_new_year(self):
+        html = ('<table><tr><th>ガチャ</th><th>おすすめ度/期間/ピックアップ</th></tr>'
+                '<tr><td>武器ガチャ</td><td>12/10(木)～12/16(水)</td></tr>'
+                '<tr><td>前半ガチャ</td><td>★★★★★12/16(水)～1/5(火)</td></tr>'
+                '<tr><td>後半ガチャ</td><td>1/5(火)～1/26(火)</td></tr></table>')
+        for day, expected in [((2026, 12, 2), "12/16"), ((2026, 12, 16), "12/16"),
+                              ((2026, 12, 20), "1/5"), ((2027, 1, 2), "1/5"),
+                              ((2027, 1, 6), "1/26")]:
+            with self.subTest(day=day), patch.object(server, "datetime", wraps=datetime) as clock:
+                clock.now.return_value = datetime(*day, tzinfo=server.JST)
+                self.assertEqual(server.genshin_schedule_date(html)[0], expected)
+
+
     def test_trickcal_uses_variant_name_and_excludes_relic_gacha(self):
         html = ('<table><tr><th>ガチャ</th><th>おすすめ度/開催期間</th></tr>'
                 '<tr><td><a href=\'#1\'>▼メイドスピッキーピックアップガチャ</a></td>'
