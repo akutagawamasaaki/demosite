@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:40:30+09:00",
+  "updated_at": "2026-12-17T01:50:17+09:00",
   "games": [
     {
       "id": "genshin",
@@ -14,53 +14,55 @@
       "next_date_url": "https://gamewith.jp/genshin/article/show/230395",
       "version": "Ver.7.3",
       "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
-      "release_date": "12/16",
+      "release_date": "1/5",
       "next_version": "",
       "date_source": "GameWith（ガチャ開始日）",
       "date_url": "https://gamewith.jp/genshin/article/show/230395",
       "new_characters": [
         {
           "name": "アナスターシャ【新規】",
-          "img": null,
-          "url": null
+          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_135.png",
+          "url": "https://gamewith.jp/genshin/article/show/565492"
         },
         {
           "name": "ダニカ【新規】",
-          "img": null,
-          "url": null
+          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_132.png",
+          "url": "https://gamewith.jp/genshin/article/show/565500"
         }
       ],
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
-        "マーヴィカ": "https://gamewith.jp/genshin/article/show/456743",
         "コロンビーナ": "https://gamewith.jp/genshin/article/show/510862",
         "サンドローネ": "https://gamewith.jp/genshin/article/show/510859",
         "オデット": "https://gamewith.jp/genshin/article/show/565497",
+        "アナスターシャ": "https://gamewith.jp/genshin/article/show/565492",
+        "八重神子": "https://gamewith.jp/genshin/article/show/287124",
+        "ダニカ": "https://gamewith.jp/genshin/article/show/565500",
         "ヴェスナ": "https://gamewith.jp/genshin/article/show/565510",
-        "兹白": "https://gamewith.jp/genshin/article/show/534265",
-        "シュヴルーズ": "https://gamewith.jp/genshin/article/show/424395",
+        "マーヴィカ": "https://gamewith.jp/genshin/article/show/456743",
         "ヴォジャニーツァ": "https://gamewith.jp/genshin/article/show/565491",
+        "リオセスリ": "https://gamewith.jp/genshin/article/show/407252",
         "シトラリ": "https://gamewith.jp/genshin/article/show/456748",
         "エスコフィエ": "https://gamewith.jp/genshin/article/show/491968",
         "スカーク": "https://gamewith.jp/genshin/article/show/424273",
         "主人公(氷)": "https://gamewith.jp/genshin/article/show/560437",
-        "八重神子": "https://gamewith.jp/genshin/article/show/287124",
+        "セノ": "https://gamewith.jp/genshin/article/show/353772",
         "イネファ": "https://gamewith.jp/genshin/article/show/504401",
         "フリンズ": "https://gamewith.jp/genshin/article/show/510863",
         "ミティヤ": "https://gamewith.jp/genshin/article/show/565495",
-        "イアンサ": "https://gamewith.jp/genshin/article/show/456751",
         "スクロース": "https://gamewith.jp/genshin/article/show/230378",
+        "兹白": "https://gamewith.jp/genshin/article/show/534265",
         "リンネア": "https://gamewith.jp/genshin/article/show/547664",
         "ラウマ": "https://gamewith.jp/genshin/article/show/508396",
         "ネフェル": "https://gamewith.jp/genshin/article/show/510866",
         "ドゥリン": "https://gamewith.jp/genshin/article/show/510865",
         "ニコ": "https://gamewith.jp/genshin/article/show/510857",
         "ベネット": "https://gamewith.jp/genshin/article/show/230381",
+        "シュヴルーズ": "https://gamewith.jp/genshin/article/show/424395",
         "モナ": "https://gamewith.jp/genshin/article/show/230377",
         "フリーナ": "https://gamewith.jp/genshin/article/show/407254",
-        "リオセスリ": "https://gamewith.jp/genshin/article/show/407252",
-        "セノ": "https://gamewith.jp/genshin/article/show/353772",
+        "イアンサ": "https://gamewith.jp/genshin/article/show/456751",
         "バレリー": "https://gamewith.jp/genshin/article/show/565499",
         "夢見月瑞希": "https://gamewith.jp/genshin/article/show/481253",
         "ファルカ": "https://gamewith.jp/genshin/article/show/495235",
@@ -166,35 +168,38 @@
       "banner_chars": [
         "アナスターシャ【新規】",
         "ダニカ【新規】",
-        "ミティヤ"
+        "アナスターシャ",
+        "ダニカ"
       ],
       "tier": [
         {
           "rank": "SS",
           "chars": [
-            "マーヴィカ",
             "コロンビーナ",
             "サンドローネ",
             "オデット",
-            "ヴェスナ",
-            "兹白"
+            "アナスターシャ",
+            "八重神子",
+            "ダニカ",
+            "ヴェスナ"
           ]
         },
         {
           "rank": "S+",
           "chars": [
-            "シュヴルーズ",
+            "マーヴィカ",
             "ヴォジャニーツァ",
+            "リオセスリ",
             "シトラリ",
             "エスコフィエ",
             "スカーク",
             "主人公(氷)",
-            "八重神子",
+            "セノ",
             "イネファ",
             "フリンズ",
             "ミティヤ",
-            "イアンサ",
             "スクロース",
+            "兹白",
             "リンネア",
             "ラウマ",
             "ネフェル"
@@ -206,10 +211,10 @@
             "ドゥリン",
             "ニコ",
             "ベネット",
+            "シュヴルーズ",
             "モナ",
             "フリーナ",
-            "リオセスリ",
-            "セノ",
+            "イアンサ",
             "バレリー",
             "夢見月瑞希",
             "ファルカ",
@@ -245,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:40:51+09:00",
+      "fetched_at": "2026-12-17T01:49:53+09:00",
       "error": null
     },
     {
@@ -464,7 +469,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:40:53+09:00",
+      "fetched_at": "2026-12-17T01:49:55+09:00",
       "error": null
     },
     {
@@ -624,7 +629,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:40:55+09:00",
+      "fetched_at": "2026-12-17T01:49:58+09:00",
       "error": null
     },
     {
@@ -781,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:40:56+09:00",
+      "fetched_at": "2026-12-17T01:50:00+09:00",
       "error": null
     },
     {
@@ -799,7 +804,7 @@
       "gacha_url": "https://game8.jp/arknights-endfield/758224",
       "version": "",
       "summary": "",
-      "release_date": "12/16",
+      "release_date": "12/23",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://game8.jp/arknights-endfield/758224",
@@ -808,11 +813,6 @@
           "name": "ケー",
           "img": "https://img.game8.jp/13240989/a8299127b4146fb97843ed37a83da7ae.webp/original",
           "url": "https://game8.jp/arknights-endfield/844563"
-        },
-        {
-          "name": "ギルベルタ",
-          "img": "https://img.game8.jp/12379701/4afcbef4c2b1dc6bb3171694bd9f0c4a.webp/original",
-          "url": "https://game8.jp/arknights-endfield/687523"
         }
       ],
       "leak_characters": [],
@@ -851,6 +851,7 @@
         "レーヴァテイン": "https://game8.jp/arknights-endfield/687524",
         "ザイヒ": "https://game8.jp/arknights-endfield/687532",
         "ペリカ": "https://game8.jp/arknights-endfield/687525",
+        "ミミノ": "https://game8.jp/arknights-endfield/844566",
         "リーフォン": "https://game8.jp/arknights-endfield/687520",
         "ラストライト": "https://game8.jp/arknights-endfield/755400",
         "ポグラニチニク": "https://game8.jp/arknights-endfield/755399",
@@ -873,8 +874,7 @@
         "キャッチャー": "https://game8.jp/arknights-endfield/755395"
       },
       "banner_chars": [
-        "ケー",
-        "ギルベルタ"
+        "ケー"
       ],
       "tier": [
         {
@@ -906,6 +906,7 @@
         {
           "rank": "A",
           "chars": [
+            "ミミノ",
             "リーフォン",
             "ラストライト",
             "ポグラニチニク",
@@ -943,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:40:58+09:00",
+      "fetched_at": "2026-12-17T01:50:02+09:00",
       "error": null
     },
     {
@@ -1053,7 +1054,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:41:00+09:00",
+      "fetched_at": "2026-12-17T01:50:04+09:00",
       "error": null
     },
     {
@@ -1074,6 +1075,11 @@
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/p5x",
       "new_characters": [
+        {
+          "name": "鹿野苺",
+          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_51.png?8?8",
+          "url": "https://gamewith.jp/p5x/506579"
+        },
         {
           "name": "結城理",
           "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_45.png?8?8",
@@ -1152,6 +1158,7 @@
       },
       "gacha_url": "https://gamewith.jp/p5x",
       "banner_chars": [
+        "鹿野苺",
         "結城理",
         "坂井綾香",
         "平野亜蘭"
@@ -1220,7 +1227,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:41:01+09:00",
+      "fetched_at": "2026-12-17T01:50:06+09:00",
       "error": null
     },
     {
@@ -1369,7 +1376,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:41:06+09:00",
+      "fetched_at": "2026-12-17T01:50:12+09:00",
       "error": null
     },
     {
@@ -1555,7 +1562,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:41:09+09:00",
+      "fetched_at": "2026-12-17T01:50:15+09:00",
       "error": null
     },
     {
@@ -1686,7 +1693,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-16T14:41:11+09:00",
+      "fetched_at": "2026-12-17T01:50:16+09:00",
       "error": null
     },
     {
@@ -1811,7 +1818,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T01:40:29+09:00",
+      "fetched_at": "2026-12-17T01:50:17+09:00",
       "error": null
     }
   ]
