@@ -12,6 +12,22 @@ class FixedDateTime(datetime):
 
 
 class GachaScheduleTests(unittest.TestCase):
+    @patch("server.datetime", FixedDateTime)
+    def test_silverpalace_limited_character(self):
+        table = ("<table><tr><th>【期間限定演目】復讐の蟻</th></tr>"
+                 "<tr><th>開催期間</th><td>サーバーオープン後〜2027/01/04(月)11:59</td></tr>"
+                 "<tr><th>ピックアップ</th><td>シンデレラ 限定 ベリンダ</td></tr></table>")
+        gear = table.replace("期間限定演目", "期間限定モノローグ").replace("シンデレラ", "装備")
+        self.assertEqual(server.silverpalace_banner(gear + table), (["シンデレラ"], "1/4"))
+        self.assertEqual(server.silverpalace_banner(table.replace("2027", "2026")), ([], ""))
+
+    def test_silverpalace_excludes_teammates(self):
+        html = ('<h2>SSランクキャラの評価・解説</h2><h3>シンデレラ</h3>'
+                '<table><tr><td><img alt="シンデレラ画像">シンデレラ</td></tr>'
+                '<tr><th>相性がいいキャラ</th><td><a href="/123">'
+                '<img alt="コーディリア画像">コーディリア</a></td></tr></table>')
+        self.assertEqual(server.parse_tier_game8(html), [{"rank": "SS", "chars": ["シンデレラ"]}])
+
     def test_genshin_schedule_before_and_across_new_year(self):
         html = ('<table><tr><th>ガチャ</th><th>おすすめ度/期間/ピックアップ</th></tr>'
                 '<tr><td>武器ガチャ</td><td>12/10(木)～12/16(水)</td></tr>'

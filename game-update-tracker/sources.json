@@ -118,5 +118,18 @@
     "tier_url": "https://game8.jp/azurpromilia/844719",
     "next_date_url": "https://game8.jp/azurpromilia/847880",
     "gacha_url": "https://game8.jp/azurpromilia/847880"
+  },
+  {
+    "id": "silverpalace",
+    "name": "白銀の城",
+    "short": "白銀の城",
+    "operator": "Elementa",
+    "status": "live",
+    "provider": "game8",
+    "url": "https://game8.jp/silverpalace",
+    "gamsgo": null,
+    "tier_url": "https://game8.jp/silverpalace/847948",
+    "next_date_url": "https://game8.jp/silverpalace/852728",
+    "gacha_url": "https://game8.jp/silverpalace/852728"
   }
 ]

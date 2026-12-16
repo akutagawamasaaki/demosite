@@ -971,6 +971,13 @@ def parse_tier_game8(html):
         rank = re.fullmatch(r"(SS|S\+|[SABCD])ランク(?:キャラの評価・解説)?", _clean(section.group(1)))
         if not rank:
             continue
+        # 個別評価の見出しがある場合、相性のいいキャラの行は含めない。
+        body = section.group(2)
+        headings = [_clean(h) for h in re.findall(r"(?is)<h3\b[^>]*>(.*?)</h3>", body)]
+        rated = [n for n in headings if _valid_name(n) and f'alt="{n}画像"' in body]
+        if rated:
+            by.setdefault(rank.group(1), []).extend(rated)
+            continue
         for row in re.findall(r"(?is)<tr\b[^>]*>(.*?)</tr>", section.group(2)):
             cell = re.search(r"(?is)<td\b[^>]*>(.*?)</td>", row)
             if not cell:
@@ -1042,6 +1049,28 @@ def _game8_icon_map(html):
         if src and "game8" in src:
             m.setdefault(a.group(1).strip(), src)
     return m
+
+
+def silverpalace_banner(html):
+    """白銀の城の期間限定演目から限定キャラと終了日を取得する。"""
+    today = datetime.now(JST).date()
+    names, ends = [], []
+    for table in re.findall(r"(?is)<table\b.*?</table>", html):
+        if "【期間限定演目】" not in table:
+            continue
+        period = re.search(r"開催期間\s*(サーバーオープン後|\d{4}/\d{1,2}/\d{1,2})"
+                           r"[^〜～~]{0,24}[〜～~]\s*(\d{4}/\d{1,2}/\d{1,2})", _clean(table))
+        if not period:
+            continue
+        start = today if period[1] == "サーバーオープン後" else _parse_full_date(period[1])
+        end = _parse_full_date(period[2])
+        if not (start and end and start <= today <= end):
+            continue
+        ends.append(end)
+        for row in re.findall(r"(?is)<tr\b.*?</tr>", table):
+            if "ピックアップ" in row:
+                names.extend(re.findall(r"(\S+)\s+限定", _clean(row).partition("ピックアップ")[2]))
+    return list(dict.fromkeys(names)), (f"{min(ends).month}/{min(ends).day}" if ends else "")
 
 
 def game8_gacha_chars(html):
@@ -1340,10 +1369,14 @@ def refresh_one(source, prev=None):
         # 配信予定日は攻略サイトの次回日・現行PU終了日から取得する。
         pu = ""
         nd_html = None
+        silver_names = []
         if source.get("next_date_url"):
             try:
                 nd_html = http_get(source["next_date_url"])
-                pu = pu_end_date(nd_html)
+                if source["id"] == "silverpalace":
+                    silver_names, pu = silverpalace_banner(nd_html)
+                else:
+                    pu = pu_end_date(nd_html)
             except Exception:  # noqa: BLE001
                 nd_html, pu = None, ""
 
@@ -1414,8 +1447,11 @@ def refresh_one(source, prev=None):
                     names, gimg = [], {}
                     if source.get("gacha_url"):
                         try:
-                            gh = http_get(source["gacha_url"])
-                            names = game8_gacha_chars(gh)
+                            if source["id"] == "silverpalace":
+                                gh, names = nd_html or "", silver_names
+                            else:
+                                gh = http_get(source["gacha_url"])
+                                names = game8_gacha_chars(gh)
                             gimg = _game8_icon_map(gh)
                         except Exception:  # noqa: BLE001
                             names = []
