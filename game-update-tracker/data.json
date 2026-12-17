@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:02:11+09:00",
+  "updated_at": "2026-12-17T21:36:16+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:01:52+09:00",
+      "fetched_at": "2026-12-17T21:35:55+09:00",
       "error": null
     },
     {
@@ -469,7 +469,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:01:54+09:00",
+      "fetched_at": "2026-12-17T21:35:56+09:00",
       "error": null
     },
     {
@@ -629,7 +629,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:01:55+09:00",
+      "fetched_at": "2026-12-17T21:35:58+09:00",
       "error": null
     },
     {
@@ -786,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:01:57+09:00",
+      "fetched_at": "2026-12-17T21:36:00+09:00",
       "error": null
     },
     {
@@ -944,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:01:59+09:00",
+      "fetched_at": "2026-12-17T21:36:01+09:00",
       "error": null
     },
     {
@@ -1054,7 +1054,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:02:00+09:00",
+      "fetched_at": "2026-12-17T21:36:03+09:00",
       "error": null
     },
     {
@@ -1227,7 +1227,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:02:02+09:00",
+      "fetched_at": "2026-12-17T21:36:05+09:00",
       "error": null
     },
     {
@@ -1376,7 +1376,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:02:06+09:00",
+      "fetched_at": "2026-12-17T21:36:10+09:00",
       "error": null
     },
     {
@@ -1392,30 +1392,15 @@
       "gacha_url": "https://gamewith.jp/trickcal/522382",
       "version": "",
       "summary": "トリッカルの最強キャラランキングです。トリッカル最強Tier表や強いキャラの評価などを掲載。トリッカル最強キャラランキングの参考にお役立てください。",
-      "release_date": "12/17",
+      "release_date": "12/31",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/trickcal/522382",
       "new_characters": [
         {
-          "name": "リオン",
-          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_85.png",
-          "url": "https://gamewith.jp/trickcal/590657"
-        },
-        {
-          "name": "エルフィン",
-          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_14.png",
-          "url": "https://gamewith.jp/trickcal/517594"
-        },
-        {
-          "name": "アロマセラピー",
-          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/spell_4.png?1",
-          "url": null
-        },
-        {
-          "name": "ベルベット",
-          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_48.png",
-          "url": "https://gamewith.jp/trickcal/518642"
+          "name": "オパール",
+          "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_86.png",
+          "url": "https://gamewith.jp/trickcal/595644"
         }
       ],
       "leak_characters": [],
@@ -1505,13 +1490,11 @@
         "グウィン": "https://gamewith.jp/trickcal/583166",
         "ポラン": "https://gamewith.jp/trickcal/586299",
         "スピッキー(メイド)": "https://gamewith.jp/trickcal/587851",
-        "リオン": "https://gamewith.jp/trickcal/590657"
+        "リオン": "https://gamewith.jp/trickcal/590657",
+        "オパール": "https://gamewith.jp/trickcal/595644"
       },
       "banner_chars": [
-        "リオン",
-        "エルフィン",
-        "アロマセラピー",
-        "ベルベット"
+        "オパール"
       ],
       "tier": [
         {
@@ -1541,7 +1524,8 @@
             "ネル",
             "バロン",
             "ティグ",
-            "シェルム"
+            "シェルム",
+            "オパール"
           ]
         },
         {
@@ -1562,7 +1546,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:02:08+09:00",
+      "fetched_at": "2026-12-17T21:36:13+09:00",
       "error": null
     },
     {
@@ -1579,15 +1563,15 @@
       "gacha_url": "https://game8.jp/azurpromilia/847880",
       "version": "",
       "summary": "",
-      "release_date": "12/17",
+      "release_date": "1/5",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://game8.jp/azurpromilia/847880",
       "new_characters": [
         {
-          "name": "塗山小玉",
-          "img": "https://img.game8.jp/13268116/c5c4c79218f2a3506f19309ef43f3d60.webp/show",
-          "url": "https://game8.jp/azurpromilia/846241"
+          "name": "源千代",
+          "img": "https://img.game8.jp/13268114/bab6d0e7ecccdd52bbd648387b69245e.webp/show",
+          "url": "https://game8.jp/azurpromilia/851705"
         }
       ],
       "leak_characters": [],
@@ -1601,17 +1585,19 @@
         "序盤の進め方": "https://game8.jp/azurpromilia/846240",
         "マップ": "https://game8.jp/azurpromilia/846075",
         "源千代": "https://game8.jp/azurpromilia/851705",
-        "キャスベル": "https://game8.jp/azurpromilia/846251",
+        "ファランタ": "https://game8.jp/azurpromilia/846245",
+        "塗山小玉": "https://game8.jp/azurpromilia/846241",
+        "アビィ": "https://game8.jp/azurpromilia/846248",
+        "シャル": "https://game8.jp/azurpromilia/846247",
         "蘭香子": "https://game8.jp/azurpromilia/846250",
+        "ルビーナ": "https://game8.jp/azurpromilia/846249",
+        "キャスベル": "https://game8.jp/azurpromilia/846251",
         "ノノ": "https://game8.jp/azurpromilia/846254",
         "カタル": "https://game8.jp/azurpromilia/846261",
-        "塗山小玉": "https://game8.jp/azurpromilia/846241",
         "メイプル": "https://game8.jp/azurpromilia/846262",
         "主人公": "https://game8.jp/azurpromilia/846253",
         "メーツァ": "https://game8.jp/azurpromilia/846242",
         "アニス": "https://game8.jp/azurpromilia/846263",
-        "シャル": "https://game8.jp/azurpromilia/846247",
-        "アビィ": "https://game8.jp/azurpromilia/846248",
         "ルルカ": "https://game8.jp/azurpromilia/846246",
         "4": "https://game8.jp/azurpromilia/847894",
         "増幅": "https://game8.jp/azurpromilia/847908",
@@ -1619,12 +1605,10 @@
         "猛攻": "https://game8.jp/azurpromilia/847907",
         "爆発": "https://game8.jp/azurpromilia/847905",
         "破壊": "https://game8.jp/azurpromilia/847906",
-        "ルビーナ": "https://game8.jp/azurpromilia/846249",
         "支援": "https://game8.jp/azurpromilia/847909",
         "ミィティ": "https://game8.jp/azurpromilia/846259",
         "寒悠悠": "https://game8.jp/azurpromilia/846257",
         "ペイペイ": "https://game8.jp/azurpromilia/846252",
-        "ファランタ": "https://game8.jp/azurpromilia/846245",
         "モーレン": "https://game8.jp/azurpromilia/846244",
         "リリィ": "https://game8.jp/azurpromilia/846258",
         "テララ": "https://game8.jp/azurpromilia/846255",
@@ -1642,7 +1626,7 @@
         "無": "https://game8.jp/azurpromilia/847904"
       },
       "banner_chars": [
-        "塗山小玉"
+        "源千代"
       ],
       "tier": [
         {
@@ -1661,6 +1645,7 @@
             "アビィ",
             "シャル",
             "ルルカ",
+            "ファランタ",
             "メーツァ"
           ]
         },
@@ -1673,7 +1658,6 @@
             "寒悠悠",
             "ペイペイ",
             "蘭香子",
-            "ファランタ",
             "モーレン"
           ]
         },
@@ -1694,7 +1678,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:02:09+09:00",
+      "fetched_at": "2026-12-17T21:36:14+09:00",
       "error": null
     },
     {
@@ -1736,39 +1720,47 @@
         "シンデレラ評価": "https://game8.jp/silverpalace/847957",
         "リセマラ": "https://game8.jp/silverpalace/847952",
         "最強キャラ": "https://game8.jp/silverpalace/847948",
-        "シンデレラ": "https://game8.jp/silverpalace/847957",
         "燃焼": "https://game8.jp/silverpalace/854046",
-        "スキル火力": "https://game8.jp/silverpalace/854040",
+        "シンデレラ": "https://game8.jp/silverpalace/847957",
+        "フウ": "https://game8.jp/silverpalace/847959",
         "コーディリア": "https://game8.jp/silverpalace/847966",
-        "シンシア2世": "https://game8.jp/silverpalace/847973",
-        "クラティ": "https://game8.jp/silverpalace/847970",
-        "凍結": "https://game8.jp/silverpalace/854047",
-        "耐久回復": "https://game8.jp/silverpalace/854065",
-        "レックス": "https://game8.jp/silverpalace/847971",
         "電撃": "https://game8.jp/silverpalace/854050",
-        "共振火力": "https://game8.jp/silverpalace/854059",
-        "グリム": "https://game8.jp/silverpalace/847960",
+        "レックス": "https://game8.jp/silverpalace/847971",
         "ローレン": "https://game8.jp/silverpalace/847961",
+        "グリム": "https://game8.jp/silverpalace/847960",
         "純化": "https://game8.jp/silverpalace/854052",
-        "戦場支援": "https://game8.jp/silverpalace/854062",
         "ティンズリー": "https://game8.jp/silverpalace/847975",
-        "共振制圧": "https://game8.jp/silverpalace/854061",
+        "シンシア2世": "https://game8.jp/silverpalace/847973",
         "グシア": "https://game8.jp/silverpalace/847969",
-        "スキル制圧": "https://game8.jp/silverpalace/854060",
-        "フェイス": "https://game8.jp/silverpalace/847968",
         "重力": "https://game8.jp/silverpalace/854049",
         "探偵": "https://game8.jp/silverpalace/844599",
+        "フェイス": "https://game8.jp/silverpalace/847968",
         "スーザン": "https://game8.jp/silverpalace/847967",
-        "ファソ": "https://game8.jp/silverpalace/847958",
-        "輝核": "https://game8.jp/silverpalace/854051",
-        "フウ": "https://game8.jp/silverpalace/847959",
-        "アーガス": "https://game8.jp/silverpalace/847962",
+        "凍結": "https://game8.jp/silverpalace/854047",
+        "クラティ": "https://game8.jp/silverpalace/847970",
         "ベリンダ": "https://game8.jp/silverpalace/847963",
-        "クランク隊長": "https://game8.jp/silverpalace/847964",
+        "アーガス": "https://game8.jp/silverpalace/847962",
+        "輝核": "https://game8.jp/silverpalace/854051",
         "ブルータング": "https://game8.jp/silverpalace/847965",
-        "共振サポート": "https://game8.jp/silverpalace/854064",
+        "クランク隊長": "https://game8.jp/silverpalace/847964",
+        "ファソ": "https://game8.jp/silverpalace/847958",
+        "腐食": "https://game8.jp/silverpalace/854053",
         "モルガーヌ": "https://game8.jp/silverpalace/847974",
-        "腐食": "https://game8.jp/silverpalace/854053"
+        "5": "https://game8.jp/silverpalace/854037",
+        "無法者": "https://game8.jp/silverpalace/854058",
+        "スキル火力": "https://game8.jp/silverpalace/854040",
+        "守護者": "https://game8.jp/silverpalace/854054",
+        "耐久回復": "https://game8.jp/silverpalace/854065",
+        "英雄": "https://game8.jp/silverpalace/854041",
+        "共振火力": "https://game8.jp/silverpalace/854059",
+        "証人": "https://game8.jp/silverpalace/854056",
+        "戦場支援": "https://game8.jp/silverpalace/854062",
+        "共振制圧": "https://game8.jp/silverpalace/854061",
+        "4": "https://game8.jp/silverpalace/854039",
+        "亡者": "https://game8.jp/silverpalace/854055",
+        "スキル制圧": "https://game8.jp/silverpalace/854060",
+        "救世者": "https://game8.jp/silverpalace/854057",
+        "共振サポート": "https://game8.jp/silverpalace/854064"
       },
       "banner_chars": [
         "シンデレラ"
@@ -1819,7 +1811,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-17T14:02:10+09:00",
+      "fetched_at": "2026-12-17T21:36:15+09:00",
       "error": null
     }
   ]
