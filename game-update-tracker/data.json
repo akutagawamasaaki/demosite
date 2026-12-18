@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:29:39+09:00",
+  "updated_at": "2026-12-18T21:11:22+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:20+09:00",
+      "fetched_at": "2026-12-18T21:11:02+09:00",
       "error": null
     },
     {
@@ -469,7 +469,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:21+09:00",
+      "fetched_at": "2026-12-18T21:11:04+09:00",
       "error": null
     },
     {
@@ -629,7 +629,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:23+09:00",
+      "fetched_at": "2026-12-18T21:11:06+09:00",
       "error": null
     },
     {
@@ -786,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:25+09:00",
+      "fetched_at": "2026-12-18T21:11:07+09:00",
       "error": null
     },
     {
@@ -828,6 +828,7 @@
         "スー": "https://game8.jp/arknights-endfield/802559",
         "ミンホ": "https://game8.jp/arknights-endfield/822406",
         "ケーちゃん": "https://game8.jp/arknights-endfield/844563",
+        "ミミノ": "https://game8.jp/arknights-endfield/844566",
         "前衛": "https://game8.jp/arknights-endfield/707770",
         "電磁": "https://game8.jp/arknights-endfield/707780",
         "補助": "https://game8.jp/arknights-endfield/707772",
@@ -851,7 +852,6 @@
         "レーヴァテイン": "https://game8.jp/arknights-endfield/687524",
         "ザイヒ": "https://game8.jp/arknights-endfield/687532",
         "ペリカ": "https://game8.jp/arknights-endfield/687525",
-        "ミミノ": "https://game8.jp/arknights-endfield/844566",
         "リーフォン": "https://game8.jp/arknights-endfield/687520",
         "ラストライト": "https://game8.jp/arknights-endfield/755400",
         "ポグラニチニク": "https://game8.jp/arknights-endfield/755399",
@@ -944,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:26+09:00",
+      "fetched_at": "2026-12-18T21:11:09+09:00",
       "error": null
     },
     {
@@ -1054,7 +1054,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:28+09:00",
+      "fetched_at": "2026-12-18T21:11:10+09:00",
       "error": null
     },
     {
@@ -1227,7 +1227,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:30+09:00",
+      "fetched_at": "2026-12-18T21:11:12+09:00",
       "error": null
     },
     {
@@ -1376,7 +1376,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:34+09:00",
+      "fetched_at": "2026-12-18T21:11:17+09:00",
       "error": null
     },
     {
@@ -1546,7 +1546,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:36+09:00",
+      "fetched_at": "2026-12-18T21:11:19+09:00",
       "error": null
     },
     {
@@ -1678,7 +1678,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:37+09:00",
+      "fetched_at": "2026-12-18T21:11:21+09:00",
       "error": null
     },
     {
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-18T13:29:39+09:00",
+      "fetched_at": "2026-12-18T21:11:22+09:00",
       "error": null
     }
   ]
