@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:58:45+09:00",
+  "updated_at": "2026-12-20T13:04:43+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:24+09:00",
+      "fetched_at": "2026-12-20T13:04:25+09:00",
       "error": null
     },
     {
@@ -469,7 +469,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:26+09:00",
+      "fetched_at": "2026-12-20T13:04:26+09:00",
       "error": null
     },
     {
@@ -629,7 +629,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:27+09:00",
+      "fetched_at": "2026-12-20T13:04:28+09:00",
       "error": null
     },
     {
@@ -786,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:29+09:00",
+      "fetched_at": "2026-12-20T13:04:29+09:00",
       "error": null
     },
     {
@@ -944,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:31+09:00",
+      "fetched_at": "2026-12-20T13:04:30+09:00",
       "error": null
     },
     {
@@ -1054,7 +1054,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:33+09:00",
+      "fetched_at": "2026-12-20T13:04:32+09:00",
       "error": null
     },
     {
@@ -1070,7 +1070,7 @@
       "manual_date": "7/16",
       "version": "Ver.5.0",
       "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.5.0のアプデ内容・ロードマップ確認にお役立てください。",
-      "release_date": "12/20",
+      "release_date": "12/24",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/p5x",
@@ -1227,7 +1227,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:35+09:00",
+      "fetched_at": "2026-12-20T13:04:34+09:00",
       "error": null
     },
     {
@@ -1376,7 +1376,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:40+09:00",
+      "fetched_at": "2026-12-20T13:04:37+09:00",
       "error": null
     },
     {
@@ -1546,7 +1546,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:42+09:00",
+      "fetched_at": "2026-12-20T13:04:40+09:00",
       "error": null
     },
     {
@@ -1678,7 +1678,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:43+09:00",
+      "fetched_at": "2026-12-20T13:04:41+09:00",
       "error": null
     },
     {
@@ -1713,7 +1713,7 @@
         "交換コード": "https://game8.jp/silverpalace/852508",
         "マップ": "https://game8.jp/silverpalace/853647",
         "編成": "https://game8.jp/silverpalace/847949",
-        "ガチャ確率": "https://game8.jp/silverpalace/844755",
+        "依頼": "https://game8.jp/silverpalace/860629",
         "全キャラ": "https://game8.jp/silverpalace/847928",
         "ガチャ情報": "https://game8.jp/silverpalace/852728",
         "序盤進め方": "https://game8.jp/silverpalace/855309",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-20T05:58:45+09:00",
+      "fetched_at": "2026-12-20T13:04:43+09:00",
       "error": null
     }
   ]
