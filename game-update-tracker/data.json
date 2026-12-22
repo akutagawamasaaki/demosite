@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:34:02+09:00",
+  "updated_at": "2026-12-22T09:11:11+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:11+09:00",
+      "fetched_at": "2026-12-22T09:10:32+09:00",
       "error": null
     },
     {
@@ -469,9 +469,8 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T13:37:37+09:00",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "stale_since": "2026-12-21T13:37:37+09:00"
+      "fetched_at": "2026-12-22T09:10:37+09:00",
+      "error": null
     },
     {
       "id": "zenless",
@@ -630,7 +629,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:19+09:00",
+      "fetched_at": "2026-12-22T09:10:43+09:00",
       "error": null
     },
     {
@@ -645,9 +644,9 @@
       "next_date_url": "https://gamewith.jp/wutheringwaves/451154",
       "version": "Ver.4.0",
       "summary": "鳴潮3.8アプデ情報です。3.8がいつ開催か、Ver3.8はいつ実装か、新キャラ、マップ、配布、音骸、メンテナンス、アップデート情報などを掲載。鳴潮Ver3.8について知りたい方は参考にしてください。",
-      "release_date": "12/21",
+      "release_date": "未定",
       "next_version": "",
-      "date_source": "予測（PU終了日）",
+      "date_source": "",
       "date_url": "https://gamewith.jp/wutheringwaves/451154",
       "new_characters": [
         {
@@ -787,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:27+09:00",
+      "fetched_at": "2026-12-22T09:10:50+09:00",
       "error": null
     },
     {
@@ -945,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:30+09:00",
+      "fetched_at": "2026-12-22T09:10:52+09:00",
       "error": null
     },
     {
@@ -1056,7 +1055,8 @@
         }
       ],
       "fetched_at": "2026-12-21T23:33:40+09:00",
-      "error": null
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "stale_since": "2026-12-21T23:33:40+09:00"
     },
     {
       "id": "p5x",
@@ -1228,7 +1228,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:48+09:00",
+      "fetched_at": "2026-12-22T09:10:58+09:00",
       "error": null
     },
     {
@@ -1377,7 +1377,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:52+09:00",
+      "fetched_at": "2026-12-22T09:11:03+09:00",
       "error": null
     },
     {
@@ -1393,9 +1393,9 @@
       "gacha_url": "https://gamewith.jp/trickcal/522382",
       "version": "",
       "summary": "トリッカルの最強キャラランキングです。トリッカル最強Tier表や強いキャラの評価などを掲載。トリッカル最強キャラランキングの参考にお役立てください。",
-      "release_date": "未定",
+      "release_date": "12/31",
       "next_version": "",
-      "date_source": "",
+      "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/trickcal/522382",
       "new_characters": [
         {
@@ -1547,7 +1547,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:33:59+09:00",
+      "fetched_at": "2026-12-22T09:11:08+09:00",
       "error": null
     },
     {
@@ -1679,7 +1679,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:34:00+09:00",
+      "fetched_at": "2026-12-22T09:11:09+09:00",
       "error": null
     },
     {
@@ -1812,7 +1812,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-21T23:34:02+09:00",
+      "fetched_at": "2026-12-22T09:11:11+09:00",
       "error": null
     }
   ]
