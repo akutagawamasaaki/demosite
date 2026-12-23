@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:09:04+09:00",
+  "updated_at": "2026-12-23T14:14:42+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:23+09:00",
+      "fetched_at": "2026-12-23T14:14:22+09:00",
       "error": null
     },
     {
@@ -271,29 +271,26 @@
       "date_url": "https://gamewith.jp/houkaistarrail/article/show/402987",
       "new_characters": [
         {
-          "name": "星神★アッハ",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_94_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/577033"
+          "name": "エレン",
+          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_95_c.png",
+          "url": "https://gamewith.jp/houkaistarrail/article/show/584641"
         },
         {
-          "name": "黄泉",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_46_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/429409"
+          "name": "アストラ",
+          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_96_c.png",
+          "url": "https://gamewith.jp/houkaistarrail/article/show/585637"
         },
         {
-          "name": "丹恒・飲月",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_31_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/412808"
-        },
-        {
-          "name": "景元",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_24_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/389917"
+          "name": "水着ロビン",
+          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_91_c.png",
+          "url": "https://gamewith.jp/houkaistarrail/article/show/565891"
         }
       ],
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
+        "アストラ": "https://gamewith.jp/houkaistarrail/article/show/585637",
+        "エレン": "https://gamewith.jp/houkaistarrail/article/show/584641",
         "星神★アッハ": "https://gamewith.jp/houkaistarrail/article/show/577033",
         "パール": "https://gamewith.jp/houkaistarrail/article/show/572184",
         "水着アベンチュリン": "https://gamewith.jp/houkaistarrail/article/show/565894",
@@ -391,15 +388,16 @@
       },
       "gacha_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "banner_chars": [
-        "星神★アッハ",
-        "黄泉",
-        "丹恒・飲月",
-        "景元"
+        "エレン",
+        "アストラ",
+        "水着ロビン"
       ],
       "tier": [
         {
           "rank": "SS",
           "chars": [
+            "アストラ",
+            "エレン",
             "星神★アッハ",
             "パール",
             "水着アベンチュリン",
@@ -469,7 +467,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T09:09:03+09:00",
+      "fetched_at": "2026-12-23T14:14:23+09:00",
       "error": null
     },
     {
@@ -629,7 +627,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:27+09:00",
+      "fetched_at": "2026-12-23T14:14:25+09:00",
       "error": null
     },
     {
@@ -788,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:28+09:00",
+      "fetched_at": "2026-12-23T14:14:27+09:00",
       "error": null
     },
     {
@@ -946,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:30+09:00",
+      "fetched_at": "2026-12-23T14:14:28+09:00",
       "error": null
     },
     {
@@ -968,19 +966,15 @@
       "date_url": "https://gamewith.jp/nte/556586",
       "new_characters": [
         {
-          "name": "Exe",
-          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_26.png",
-          "url": "https://gamewith.jp/nte/590481"
-        },
-        {
-          "name": "カオス",
-          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_18.png",
-          "url": "https://gamewith.jp/nte/561676"
+          "name": "イロヒ",
+          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_20.png",
+          "url": "https://gamewith.jp/nte/563075"
         }
       ],
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
+        "ニーシャ": "https://gamewith.jp/nte/596043",
         "Exe": "https://gamewith.jp/nte/590481",
         "イェルム": "https://gamewith.jp/nte/586763",
         "明音凛": "https://gamewith.jp/nte/573344",
@@ -1009,14 +1003,14 @@
         "異能者・零": "https://gamewith.jp/nte/555725"
       },
       "banner_chars": [
-        "Exe",
-        "カオス",
-        "イェルム"
+        "イロヒ",
+        "ニーシャ"
       ],
       "tier": [
         {
           "rank": "SS",
           "chars": [
+            "ニーシャ",
             "Exe",
             "イェルム",
             "明音凛",
@@ -1056,7 +1050,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:33+09:00",
+      "fetched_at": "2026-12-23T14:14:30+09:00",
       "error": null
     },
     {
@@ -1249,7 +1243,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:34+09:00",
+      "fetched_at": "2026-12-23T14:14:32+09:00",
       "error": null
     },
     {
@@ -1265,25 +1259,25 @@
       "next_date_url": "https://gamerch.com/chaoszeronightmare/",
       "version": "",
       "summary": "",
-      "release_date": "12/23",
+      "release_date": "1/13",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamerch.com/chaoszeronightmare/",
       "new_characters": [
         {
-          "name": "ダリア",
-          "img": "https://cdn.gamerch.com/resize/eyJidWNrZXQiOiJnYW1lcmNoLWltZy1jb250ZW50cyIsImtleSI6Indpa2lcLzU1MTRcL2VudHJ5XC91bGpWMWo2eS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjUwLCJmaXQiOiJjb3ZlciJ9fX0=",
-          "url": "https://gamerch.com/chaoszeronightmare/1036300"
+          "name": "エーテア",
+          "img": "https://cdn.gamerch.com/resize/eyJidWNrZXQiOiJnYW1lcmNoLWltZy1jb250ZW50cyIsImtleSI6Indpa2lcLzU1MTRcL2VudHJ5XC9EajZmZzFWei5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjUwLCJmaXQiOiJjb3ZlciJ9fX0=",
+          "url": "https://gamerch.com/chaoszeronightmare/1043371"
         },
         {
-          "name": "アミール",
-          "img": "https://cdn.gamerch.com/resize/eyJidWNrZXQiOiJnYW1lcmNoLWltZy1jb250ZW50cyIsImtleSI6Indpa2lcLzU1MTRcL2VudHJ5XC9jRklBSktWNS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjUwLCJmaXQiOiJjb3ZlciJ9fX0=",
-          "url": "https://gamerch.com/chaoszeronightmare/942036"
+          "name": "オーウェン",
+          "img": "https://cdn.gamerch.com/resize/eyJidWNrZXQiOiJnYW1lcmNoLWltZy1jb250ZW50cyIsImtleSI6Indpa2lcLzU1MTRcL2VudHJ5XC9MdHFGTGdKWi5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjUwLCJmaXQiOiJjb3ZlciJ9fX0=",
+          "url": "https://gamerch.com/chaoszeronightmare/942030"
         },
         {
-          "name": "アニカ",
-          "img": "https://cdn.gamerch.com/resize/eyJidWNrZXQiOiJnYW1lcmNoLWltZy1jb250ZW50cyIsImtleSI6Indpa2lcLzU1MTRcL2VudHJ5XC9WcXZUVkdvdC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjUwLCJmaXQiOiJjb3ZlciJ9fX0=",
-          "url": "https://gamerch.com/chaoszeronightmare/1018244"
+          "name": "トレサ",
+          "img": "https://cdn.gamerch.com/resize/eyJidWNrZXQiOiJnYW1lcmNoLWltZy1jb250ZW50cyIsImtleSI6Indpa2lcLzU1MTRcL2VudHJ5XC9MT2FyalZyNC5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjUwLCJmaXQiOiJjb3ZlciJ9fX0=",
+          "url": "https://gamerch.com/chaoszeronightmare/942035"
         }
       ],
       "leak_characters": [],
@@ -1295,6 +1289,7 @@
         "ヒルデ": "https://gamerch.com/chaoszeronightmare/1000492",
         "テネブレア": "https://gamerch.com/chaoszeronightmare/990974",
         "ハイデマリ": "https://gamerch.com/chaoszeronightmare/983591",
+        "エーテア": "https://gamerch.com/chaoszeronightmare/1043371",
         "ダリア": "https://gamerch.com/chaoszeronightmare/1036300",
         "フェイ": "https://gamerch.com/chaoszeronightmare/995382",
         "アーデルハイト": "https://gamerch.com/chaoszeronightmare/986739",
@@ -1333,9 +1328,9 @@
       },
       "gacha_url": "https://gamerch.com/chaoszeronightmare/",
       "banner_chars": [
-        "ダリア",
-        "アミール",
-        "アニカ"
+        "エーテア",
+        "オーウェン",
+        "トレサ"
       ],
       "tier": [
         {
@@ -1352,6 +1347,7 @@
         {
           "rank": "S+",
           "chars": [
+            "エーテア",
             "ダリア",
             "フェイ",
             "アーデルハイト",
@@ -1398,7 +1394,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:39+09:00",
+      "fetched_at": "2026-12-23T14:14:36+09:00",
       "error": null
     },
     {
@@ -1568,7 +1564,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:42+09:00",
+      "fetched_at": "2026-12-23T14:14:38+09:00",
       "error": null
     },
     {
@@ -1700,7 +1696,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:44+09:00",
+      "fetched_at": "2026-12-23T14:14:40+09:00",
       "error": null
     },
     {
@@ -1833,7 +1829,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:45+09:00",
+      "fetched_at": "2026-12-23T14:14:41+09:00",
       "error": null
     }
   ]
