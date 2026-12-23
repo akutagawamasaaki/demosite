@@ -800,6 +800,24 @@ _RANGE_RE = re.compile(
     r"((?:\d{4}[年/／.])?\d{1,2}[/／月]\d{1,2})")
 
 
+def starrail_update_date(html):
+    """スタレの単独のアップデート日欄から、当日を含む直近の配信日を返す。"""
+    today = datetime.now(JST).date()
+    dates = []
+    for row in re.findall(r"(?is)<tr\b.*?</tr>", html):
+        cells = [_clean(c) for c in re.findall(r"(?is)<t[dh]\b.*?</t[dh]>", row)]
+        if len(cells) != 2 or cells[0] != "アップデート日":
+            continue
+        if re.match(r"\d{4}[年/／.]", cells[1]):
+            day = _parse_full_date(cells[1])
+            if day and day >= today:
+                dates.append(day)
+    if dates:
+        day = min(dates)
+        return f"{day.month}/{day.day}"
+    return ""
+
+
 def genshin_schedule_date(html):
     """原神のおすすめ度表から次のガチャ開始日、または現行ガチャの終了日を返す。"""
     today = datetime.now(JST).date()
@@ -1353,8 +1371,12 @@ def refresh_one(source, prev=None):
     try:
         # 更新ページ（バージョン・スケジュール）の解析は GameWith 提供のみ
         gw_next, gw_chars, gw_new = None, [], []
+        announced = ""
         if provider == "gamewith":
-            parsed = parse_gamewith(http_get(source["url"]))
+            update_html = http_get(source["url"])
+            if source.get("id") == "starrail":
+                announced = starrail_update_date(update_html)
+            parsed = parse_gamewith(update_html)
             gw_next = parsed.pop("gw_next", None)
             gw_new = parsed.pop("new_characters", [])  # 更新ページの新キャラ（名前＋画像）
             gw_chars = [c["name"] for c in gw_new]
@@ -1384,7 +1406,9 @@ def refresh_one(source, prev=None):
         new_chars = []
 
         schedule = genshin_schedule_date(nd_html) if source.get("id") == "genshin" and nd_html else None
-        if gw_next:
+        if announced:
+            release, date_source = announced, "GameWith（アップデート日）"
+        elif gw_next:
             next_ver, release = gw_next
             date_source = "GameWith（暫定）"
         elif schedule:
@@ -1396,7 +1420,8 @@ def refresh_one(source, prev=None):
             release, date_source = source["manual_date"], "手動（予測）"
         # 次回配信予定リンクは攻略サイトへ。
         # 優先: ガチャスケジュール → 次回日ページ → 更新まとめページ。
-        date_url = source.get("gacha_url") or source.get("next_date_url") or source["url"]
+        if not announced:
+            date_url = source.get("gacha_url") or source.get("next_date_url") or source["url"]
 
         g.update({"release_date": release, "next_version": next_ver,
                   "date_source": date_source, "date_url": date_url,

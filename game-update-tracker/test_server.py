@@ -12,6 +12,16 @@ class FixedDateTime(datetime):
 
 
 class GachaScheduleTests(unittest.TestCase):
+    def test_starrail_update_without_version_column(self):
+        html = ('<table><tr><th>実装時期</th><td>2026/12/22</td></tr>'
+                '<tr><th style="width:30%">アップデート日</th>'
+                '<td>2026/12/23(水) 12:00頃</td></tr></table>')
+        for day, expected in [(22, "12/23"), (23, "12/23"), (24, "")]:
+            with self.subTest(day=day), patch.object(server, "datetime", wraps=datetime) as clock:
+                clock.now.return_value = datetime(2026, 12, day, tzinfo=server.JST)
+                self.assertEqual(server.starrail_update_date(html), expected)
+
+
     @patch("server.datetime", FixedDateTime)
     def test_silverpalace_limited_character(self):
         table = ("<table><tr><th>【期間限定演目】復讐の蟻</th></tr>"

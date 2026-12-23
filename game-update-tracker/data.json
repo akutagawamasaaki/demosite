@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T07:49:45+09:00",
+  "updated_at": "2026-12-23T09:09:04+09:00",
   "games": [
     {
       "id": "genshin",
@@ -265,10 +265,10 @@
       "next_date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "version": "Ver.4.8",
       "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
-      "release_date": "未定",
+      "release_date": "12/23",
       "next_version": "",
-      "date_source": "",
-      "date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
+      "date_source": "GameWith（アップデート日）",
+      "date_url": "https://gamewith.jp/houkaistarrail/article/show/402987",
       "new_characters": [
         {
           "name": "星神★アッハ",
@@ -469,7 +469,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T07:49:25+09:00",
+      "fetched_at": "2026-12-23T09:09:03+09:00",
       "error": null
     },
     {
