@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:18:39+09:00",
+  "updated_at": "2026-12-24T07:40:16+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:16+09:00",
+      "fetched_at": "2026-12-24T07:39:54+09:00",
       "error": null
     },
     {
@@ -265,10 +265,10 @@
       "next_date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "version": "Ver.4.8",
       "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
-      "release_date": "12/23",
+      "release_date": "1/13",
       "next_version": "",
-      "date_source": "GameWith（アップデート日）",
-      "date_url": "https://gamewith.jp/houkaistarrail/article/show/402987",
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "new_characters": [
         {
           "name": "エレン",
@@ -467,7 +467,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:18+09:00",
+      "fetched_at": "2026-12-24T07:39:56+09:00",
       "error": null
     },
     {
@@ -627,7 +627,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:20+09:00",
+      "fetched_at": "2026-12-24T07:39:58+09:00",
       "error": null
     },
     {
@@ -786,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:22+09:00",
+      "fetched_at": "2026-12-24T07:39:59+09:00",
       "error": null
     },
     {
@@ -944,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:25+09:00",
+      "fetched_at": "2026-12-24T07:40:02+09:00",
       "error": null
     },
     {
@@ -960,15 +960,15 @@
       "gacha_url": "https://gamewith.jp/nte/556586",
       "version": "Ver.1.6",
       "summary": "NTEのアップデート最新情報まとめです。NTEアプデの日付や時間、補填内容やアプデ内容などを掲載。NTE(ネバエバ)のアップデート情報の確認にお役立て下さい。",
-      "release_date": "12/23",
+      "release_date": "1/13",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/nte/556586",
       "new_characters": [
         {
-          "name": "イロヒ",
-          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_20.png",
-          "url": "https://gamewith.jp/nte/563075"
+          "name": "ニーシャ",
+          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_27.png",
+          "url": "https://gamewith.jp/nte/596043"
         }
       ],
       "leak_characters": [],
@@ -1003,7 +1003,6 @@
         "異能者・零": "https://gamewith.jp/nte/555725"
       },
       "banner_chars": [
-        "イロヒ",
         "ニーシャ"
       ],
       "tier": [
@@ -1050,7 +1049,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:27+09:00",
+      "fetched_at": "2026-12-24T07:40:04+09:00",
       "error": null
     },
     {
@@ -1071,6 +1070,11 @@
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/p5x",
       "new_characters": [
+        {
+          "name": "エリザベス",
+          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_62.png?8?8",
+          "url": "https://gamewith.jp/p5x/595704"
+        },
         {
           "name": "コロマル",
           "img": null,
@@ -1095,11 +1099,6 @@
           "name": "片山久未",
           "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_52.png?8?8",
           "url": "https://gamewith.jp/p5x/506584"
-        },
-        {
-          "name": "坂井綾香",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_29.png?8?8",
-          "url": "https://gamewith.jp/p5x/513047"
         }
       ],
       "leak_characters": [],
@@ -1170,13 +1169,12 @@
       },
       "gacha_url": "https://gamewith.jp/p5x",
       "banner_chars": [
+        "エリザベス",
         "コロマル",
         "YUI・MUSUBI",
         "鹿野苺",
         "結城理",
-        "片山久未",
-        "坂井綾香",
-        "エリザベス"
+        "片山久未"
       ],
       "tier": [
         {
@@ -1243,7 +1241,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:29+09:00",
+      "fetched_at": "2026-12-24T07:40:05+09:00",
       "error": null
     },
     {
@@ -1394,7 +1392,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:34+09:00",
+      "fetched_at": "2026-12-24T07:40:10+09:00",
       "error": null
     },
     {
@@ -1564,7 +1562,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:36+09:00",
+      "fetched_at": "2026-12-24T07:40:12+09:00",
       "error": null
     },
     {
@@ -1696,7 +1694,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:38+09:00",
+      "fetched_at": "2026-12-24T07:40:14+09:00",
       "error": null
     },
     {
@@ -1829,7 +1827,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-23T22:18:39+09:00",
+      "fetched_at": "2026-12-24T07:40:16+09:00",
       "error": null
     }
   ]
