@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:53:28+09:00",
+  "updated_at": "2026-12-24T14:20:39+09:00",
   "games": [
     {
       "id": "genshin",
@@ -251,7 +251,8 @@
         }
       ],
       "fetched_at": "2026-12-24T07:39:54+09:00",
-      "error": null
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "stale_since": "2026-12-24T07:39:54+09:00"
     },
     {
       "id": "starrail",
@@ -265,25 +266,15 @@
       "next_date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "version": "Ver.4.8",
       "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
-      "release_date": "1/13",
+      "release_date": "未定",
       "next_version": "",
-      "date_source": "予測（PU終了日）",
+      "date_source": "",
       "date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "new_characters": [
         {
           "name": "エレン",
           "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_95_c.png",
           "url": "https://gamewith.jp/houkaistarrail/article/show/584641"
-        },
-        {
-          "name": "アストラ",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_96_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/585637"
-        },
-        {
-          "name": "水着ロビン",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_91_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/565891"
         }
       ],
       "leak_characters": [],
@@ -388,9 +379,7 @@
       },
       "gacha_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "banner_chars": [
-        "エレン",
-        "アストラ",
-        "水着ロビン"
+        "エレン"
       ],
       "tier": [
         {
@@ -467,7 +456,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T07:39:56+09:00",
+      "fetched_at": "2026-12-24T14:20:09+09:00",
       "error": null
     },
     {
@@ -627,7 +616,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T07:39:58+09:00",
+      "fetched_at": "2026-12-24T14:20:18+09:00",
       "error": null
     },
     {
@@ -786,7 +775,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T07:39:59+09:00",
+      "fetched_at": "2026-12-24T14:20:26+09:00",
       "error": null
     },
     {
@@ -944,7 +933,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T09:53:27+09:00",
+      "fetched_at": "2026-12-24T14:20:28+09:00",
       "error": null
     },
     {
@@ -1050,7 +1039,8 @@
         }
       ],
       "fetched_at": "2026-12-24T07:40:04+09:00",
-      "error": null
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "stale_since": "2026-12-24T07:40:04+09:00"
     },
     {
       "id": "p5x",
@@ -1242,7 +1232,8 @@
         }
       ],
       "fetched_at": "2026-12-24T07:40:05+09:00",
-      "error": null
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "stale_since": "2026-12-24T07:40:05+09:00"
     },
     {
       "id": "chaoszero",
@@ -1392,7 +1383,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T07:40:10+09:00",
+      "fetched_at": "2026-12-24T14:20:35+09:00",
       "error": null
     },
     {
@@ -1563,7 +1554,8 @@
         }
       ],
       "fetched_at": "2026-12-24T07:40:12+09:00",
-      "error": null
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "stale_since": "2026-12-24T07:40:12+09:00"
     },
     {
       "id": "azurpromilia",
@@ -1694,7 +1686,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T07:40:14+09:00",
+      "fetched_at": "2026-12-24T14:20:37+09:00",
       "error": null
     },
     {
@@ -1827,7 +1819,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T07:40:16+09:00",
+      "fetched_at": "2026-12-24T14:20:38+09:00",
       "error": null
     }
   ]
