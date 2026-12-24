@@ -819,13 +819,13 @@ def starrail_update_date(html):
 
 
 def endfield_schedule_date(html):
-    """Game8の目次・見出しから、ガチャ更新予定の「以降」も含めて取得する。"""
+    """Game8の目次・見出しから、ガチャ更新予定の月日だけを取得する。"""
     for title in re.findall(r"(?is)<(h[23]|a)\b[^>]*>(.*?)</\1>", html):
-        m = re.fullmatch(r"次のガチャ更新予定は\s*(\d{1,2}月\d{1,2}日)(以降)?", _clean(title[1]))
+        m = re.fullmatch(r"次のガチャ更新予定は\s*(\d{1,2}月\d{1,2}日)(?:以降)?", _clean(title[1]))
         if m:
             day = _pick_future([_norm_date(m[1])])
             if day:
-                return day + (m[2] or ""), "Game8（ガチャ更新予定）"
+                return day, "Game8（ガチャ更新予定）"
     return None
 
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:52:58+09:00",
+  "updated_at": "2026-12-24T09:53:28+09:00",
   "games": [
     {
       "id": "genshin",
@@ -804,7 +804,7 @@
       "gacha_url": "https://game8.jp/arknights-endfield/758224",
       "version": "",
       "summary": "",
-      "release_date": "1/7以降",
+      "release_date": "1/7",
       "next_version": "",
       "date_source": "Game8（ガチャ更新予定）",
       "date_url": "https://game8.jp/arknights-endfield/758224",
@@ -944,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T09:52:58+09:00",
+      "fetched_at": "2026-12-24T09:53:27+09:00",
       "error": null
     },
     {
