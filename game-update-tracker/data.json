@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:28:55+09:00",
+  "updated_at": "2026-12-25T07:35:24+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:02+09:00",
+      "fetched_at": "2026-12-25T07:34:54+09:00",
       "error": null
     },
     {
@@ -468,7 +468,8 @@
         }
       ],
       "fetched_at": "2026-12-24T22:28:11+09:00",
-      "error": null
+      "error": "HTTPError: HTTP Error 500: Internal Server Error",
+      "stale_since": "2026-12-24T22:28:11+09:00"
     },
     {
       "id": "zenless",
@@ -482,20 +483,15 @@
       "next_date_url": "https://gamewith.jp/zenless/452250",
       "version": "Ver.3.4",
       "summary": "ゼンレスゾーンゼロ(ゼンゼロ/ZZZ)のアプデ(アップデート)最新情報まとめです。Ver.3.4予告番組で判明したゼンゼロアップデート内容について掲載しています。アプデ/予告番組/生放送ゼンゼロの確認にお役立て下さい。",
-      "release_date": "1/12",
+      "release_date": "未定",
       "next_version": "",
-      "date_source": "予測（PU終了日）",
+      "date_source": "",
       "date_url": "https://gamewith.jp/zenless/452250",
       "new_characters": [
         {
           "name": "サンブリンガー",
           "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara63.png",
           "url": "https://gamewith.jp/zenless/560579"
-        },
-        {
-          "name": "ロビン",
-          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara64.png",
-          "url": "https://gamewith.jp/zenless/582696"
         }
       ],
       "leak_characters": [],
@@ -568,8 +564,7 @@
       },
       "gacha_url": "https://gamewith.jp/zenless/452250",
       "banner_chars": [
-        "サンブリンガー",
-        "ロビン"
+        "サンブリンガー"
       ],
       "tier": [
         {
@@ -627,7 +622,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:19+09:00",
+      "fetched_at": "2026-12-25T07:35:00+09:00",
       "error": null
     },
     {
@@ -640,155 +635,21 @@
       "gamsgo": null,
       "tier_url": "https://gamewith.jp/wutheringwaves/449542",
       "next_date_url": "https://gamewith.jp/wutheringwaves/451154",
-      "version": "Ver.4.0",
-      "summary": "鳴潮3.8アプデ情報です。3.8がいつ開催か、Ver3.8はいつ実装か、新キャラ、マップ、配布、音骸、メンテナンス、アップデート情報などを掲載。鳴潮Ver3.8について知りたい方は参考にしてください。",
-      "release_date": "1/14",
+      "version": "",
+      "release_date": "未定",
       "next_version": "",
-      "date_source": "予測（PU終了日）",
-      "date_url": "https://gamewith.jp/wutheringwaves/451154",
-      "new_characters": [
-        {
-          "name": "アンナ",
-          "img": "https://img.gamewith.jp/article_tools/wutheringwaves/gacha/chara_62.png",
-          "url": "https://gamewith.jp/wutheringwaves/587744"
-        }
-      ],
+      "date_source": "",
+      "date_url": "https://gamewith.jp/wutheringwaves/456100",
+      "new_characters": [],
       "leak_characters": [],
       "leak_url": "",
-      "char_links": {
-        "凌陽": "https://gamewith.jp/wutheringwaves/449658",
-        "折枝": "https://gamewith.jp/wutheringwaves/456392",
-        "カルロッタ": "https://gamewith.jp/wutheringwaves/474952",
-        "緋雪": "https://gamewith.jp/wutheringwaves/549057",
-        "ルシラー": "https://gamewith.jp/wutheringwaves/531626",
-        "穂穂": "https://gamewith.jp/wutheringwaves/563871",
-        "漂泊者(回折)": "https://gamewith.jp/wutheringwaves/449660",
-        "ヴェリーナ": "https://gamewith.jp/wutheringwaves/449654",
-        "今汐": "https://gamewith.jp/wutheringwaves/452461",
-        "ショアキーパー": "https://gamewith.jp/wutheringwaves/458824",
-        "フィービー": "https://gamewith.jp/wutheringwaves/474934",
-        "ザンニー": "https://gamewith.jp/wutheringwaves/474942",
-        "リンネー": "https://gamewith.jp/wutheringwaves/531627",
-        "リューク・ヘルセン": "https://gamewith.jp/wutheringwaves/531629",
-        "ルーシー": "https://gamewith.jp/wutheringwaves/560241",
-        "リリー": "https://gamewith.jp/wutheringwaves/580545",
-        "鑑心": "https://gamewith.jp/wutheringwaves/449659",
-        "忌炎": "https://gamewith.jp/wutheringwaves/449656",
-        "漂泊者(気動)": "https://gamewith.jp/wutheringwaves/490555",
-        "シャコンヌ": "https://gamewith.jp/wutheringwaves/490558",
-        "カルテジア": "https://gamewith.jp/wutheringwaves/481518",
-        "ユーノ": "https://gamewith.jp/wutheringwaves/501174",
-        "仇遠": "https://gamewith.jp/wutheringwaves/501173",
-        "シグリカ": "https://gamewith.jp/wutheringwaves/531628",
-        "清宵": "https://gamewith.jp/wutheringwaves/563876",
-        "漂泊者(消滅)": "https://gamewith.jp/wutheringwaves/451196",
-        "ツバキ": "https://gamewith.jp/wutheringwaves/452887",
-        "ロココ": "https://gamewith.jp/wutheringwaves/474938",
-        "カンタレラ": "https://gamewith.jp/wutheringwaves/485602",
-        "フローヴァ": "https://gamewith.jp/wutheringwaves/499257",
-        "千咲": "https://gamewith.jp/wutheringwaves/501172",
-        "秧秧・玄翎": "https://gamewith.jp/wutheringwaves/563870",
-        "アンコ": "https://gamewith.jp/wutheringwaves/449653",
-        "長離": "https://gamewith.jp/wutheringwaves/452584",
-        "ブラント": "https://gamewith.jp/wutheringwaves/474933",
-        "ルパ": "https://gamewith.jp/wutheringwaves/496715",
-        "ガルブレーナ": "https://gamewith.jp/wutheringwaves/501176",
-        "モーニエ": "https://gamewith.jp/wutheringwaves/531625",
-        "エイメス": "https://gamewith.jp/wutheringwaves/537983",
-        "ダーニャ": "https://gamewith.jp/wutheringwaves/549462",
-        "景燃": "https://gamewith.jp/wutheringwaves/563875",
-        "アンナ": "https://gamewith.jp/wutheringwaves/587744",
-        "カカロ": "https://gamewith.jp/wutheringwaves/449657",
-        "吟霖": "https://gamewith.jp/wutheringwaves/449655",
-        "相里要": "https://gamewith.jp/wutheringwaves/456411",
-        "オーガスタ": "https://gamewith.jp/wutheringwaves/501175",
-        "レベッカ": "https://gamewith.jp/wutheringwaves/560238",
-        "漂泊者(電導)": "https://gamewith.jp/wutheringwaves/565555",
-        "心": "https://gamewith.jp/wutheringwaves/563877",
-        "鎖暝": "https://gamewith.jp/wutheringwaves/563874",
-        "散華": "https://gamewith.jp/wutheringwaves/449650",
-        "白芷": "https://gamewith.jp/wutheringwaves/449646",
-        "釉瑚": "https://gamewith.jp/wutheringwaves/458822",
-        "アールト": "https://gamewith.jp/wutheringwaves/449647",
-        "秧秧": "https://gamewith.jp/wutheringwaves/449645",
-        "丹瑾": "https://gamewith.jp/wutheringwaves/449651",
-        "桃祈": "https://gamewith.jp/wutheringwaves/449648",
-        "モルトフィー": "https://gamewith.jp/wutheringwaves/449649",
-        "熾霞": "https://gamewith.jp/wutheringwaves/449644",
-        "淵武": "https://gamewith.jp/wutheringwaves/449652",
-        "灯灯": "https://gamewith.jp/wutheringwaves/463901",
-        "卜霊": "https://gamewith.jp/wutheringwaves/503941"
-      },
+      "char_links": {},
       "gacha_url": "https://gamewith.jp/wutheringwaves/451154",
-      "banner_chars": [
-        "アンナ"
-      ],
-      "tier": [
-        {
-          "rank": "SS",
-          "chars": [
-            "緋雪",
-            "穂穂",
-            "ショアキーパー",
-            "リンネー",
-            "リリー",
-            "清宵",
-            "千咲",
-            "秧秧・玄翎",
-            "モーニエ",
-            "エイメス",
-            "景燃",
-            "アンナ",
-            "心",
-            "鎖暝"
-          ]
-        },
-        {
-          "rank": "S+",
-          "chars": [
-            "ルシラー",
-            "ヴェリーナ",
-            "リューク・ヘルセン",
-            "ユーノ",
-            "仇遠",
-            "シグリカ",
-            "フローヴァ",
-            "ルパ",
-            "ダーニャ",
-            "レベッカ"
-          ]
-        },
-        {
-          "rank": "S",
-          "chars": [
-            "ルーシー",
-            "シャコンヌ",
-            "カルテジア",
-            "長離",
-            "ガルブレーナ",
-            "オーガスタ",
-            "卜霊"
-          ]
-        },
-        {
-          "rank": "A+",
-          "chars": [
-            "カルロッタ",
-            "今汐",
-            "フィービー",
-            "ザンニー",
-            "漂泊者(気動)",
-            "カンタレラ",
-            "ブラント",
-            "漂泊者(電導)",
-            "散華",
-            "モルトフィー"
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-24T14:20:26+09:00",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "stale_since": "2026-12-24T14:20:26+09:00"
+      "summary": "",
+      "tier": [],
+      "banner_chars": [],
+      "fetched_at": "2026-12-25T07:35:01+09:00",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
     },
     {
       "id": "endfield",
@@ -945,7 +806,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:21+09:00",
+      "fetched_at": "2026-12-25T07:35:03+09:00",
       "error": null
     },
     {
@@ -961,9 +822,9 @@
       "gacha_url": "https://gamewith.jp/nte/556586",
       "version": "Ver.1.6",
       "summary": "NTEのアップデート最新情報まとめです。NTEアプデの日付や時間、補填内容やアプデ内容などを掲載。NTE(ネバエバ)のアップデート情報の確認にお役立て下さい。",
-      "release_date": "1/13",
+      "release_date": "未定",
       "next_version": "",
-      "date_source": "予測（PU終了日）",
+      "date_source": "",
       "date_url": "https://gamewith.jp/nte/556586",
       "new_characters": [
         {
@@ -1050,7 +911,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:33+09:00",
+      "fetched_at": "2026-12-25T07:35:11+09:00",
       "error": null
     },
     {
@@ -1075,31 +936,6 @@
           "name": "エリザベス",
           "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_62.png?8?8",
           "url": "https://gamewith.jp/p5x/595704"
-        },
-        {
-          "name": "コロマル",
-          "img": null,
-          "url": null
-        },
-        {
-          "name": "YUI・MUSUBI",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_53.png?8?8",
-          "url": "https://gamewith.jp/p5x/575040"
-        },
-        {
-          "name": "鹿野苺",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_51.png?8?8",
-          "url": "https://gamewith.jp/p5x/506579"
-        },
-        {
-          "name": "結城理",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_45.png?8?8",
-          "url": "https://gamewith.jp/p5x/560798"
-        },
-        {
-          "name": "片山久未",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_52.png?8?8",
-          "url": "https://gamewith.jp/p5x/506584"
         }
       ],
       "leak_characters": [],
@@ -1170,12 +1006,7 @@
       },
       "gacha_url": "https://gamewith.jp/p5x",
       "banner_chars": [
-        "エリザベス",
-        "コロマル",
-        "YUI・MUSUBI",
-        "鹿野苺",
-        "結城理",
-        "片山久未"
+        "エリザベス"
       ],
       "tier": [
         {
@@ -1242,7 +1073,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:37+09:00",
+      "fetched_at": "2026-12-25T07:35:13+09:00",
       "error": null
     },
     {
@@ -1393,7 +1224,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:43+09:00",
+      "fetched_at": "2026-12-25T07:35:16+09:00",
       "error": null
     },
     {
@@ -1511,7 +1342,8 @@
         "オパール": "https://gamewith.jp/trickcal/595644"
       },
       "banner_chars": [
-        "オパール"
+        "オパール",
+        "バター"
       ],
       "tier": [
         {
@@ -1563,7 +1395,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:49+09:00",
+      "fetched_at": "2026-12-25T07:35:21+09:00",
       "error": null
     },
     {
@@ -1695,7 +1527,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:54+09:00",
+      "fetched_at": "2026-12-25T07:35:22+09:00",
       "error": null
     },
     {
@@ -1828,7 +1660,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-24T22:28:55+09:00",
+      "fetched_at": "2026-12-25T07:35:23+09:00",
       "error": null
     }
   ]
