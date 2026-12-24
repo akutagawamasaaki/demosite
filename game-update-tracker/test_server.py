@@ -12,6 +12,19 @@ class FixedDateTime(datetime):
 
 
 class GachaScheduleTests(unittest.TestCase):
+    def test_endfield_schedule_across_new_year(self):
+        toc = '<a href="#hl_2">次のガチャ更新予定は1月7日以降</a>'
+        heading = '<h2 id="hl_2">次のガチャ更新予定は1月7日</h2>'
+        with patch.object(server, "datetime", wraps=datetime) as clock:
+            clock.now.return_value = datetime(2026, 12, 24, tzinfo=server.JST)
+            self.assertEqual(server.endfield_schedule_date(toc)[0], "1/7以降")
+            self.assertIsNone(server.endfield_schedule_date("<h3>ロッシ復刻ガチャ終了日が1月7日</h3>"))
+            clock.now.return_value = datetime(2027, 1, 7, tzinfo=server.JST)
+            self.assertEqual(server.endfield_schedule_date(heading)[0], "1/7")
+            clock.now.return_value = datetime(2027, 1, 8, tzinfo=server.JST)
+            self.assertIsNone(server.endfield_schedule_date(toc))
+
+
     def test_starrail_update_without_version_column(self):
         html = ('<table><tr><th>実装時期</th><td>2026/12/22</td></tr>'
                 '<tr><th style="width:30%">アップデート日</th>'

@@ -818,6 +818,17 @@ def starrail_update_date(html):
     return ""
 
 
+def endfield_schedule_date(html):
+    """Game8の目次・見出しから、ガチャ更新予定の「以降」も含めて取得する。"""
+    for title in re.findall(r"(?is)<(h[23]|a)\b[^>]*>(.*?)</\1>", html):
+        m = re.fullmatch(r"次のガチャ更新予定は\s*(\d{1,2}月\d{1,2}日)(以降)?", _clean(title[1]))
+        if m:
+            day = _pick_future([_norm_date(m[1])])
+            if day:
+                return day + (m[2] or ""), "Game8（ガチャ更新予定）"
+    return None
+
+
 def genshin_schedule_date(html):
     """原神のおすすめ度表から次のガチャ開始日、または現行ガチャの終了日を返す。"""
     today = datetime.now(JST).date()
@@ -1405,7 +1416,11 @@ def refresh_one(source, prev=None):
         # ガチャの最新キャラはティアページの「最新キャラ」節から構成する（後段）。
         new_chars = []
 
-        schedule = genshin_schedule_date(nd_html) if source.get("id") == "genshin" and nd_html else None
+        schedule = None
+        if nd_html and source.get("id") == "genshin":
+            schedule = genshin_schedule_date(nd_html)
+        elif nd_html and source.get("id") == "endfield":
+            schedule = endfield_schedule_date(nd_html)
         if announced:
             release, date_source = announced, "GameWith（アップデート日）"
         elif gw_next:
