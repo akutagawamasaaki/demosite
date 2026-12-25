@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:03:18+09:00",
+  "updated_at": "2026-12-25T19:29:52+09:00",
   "games": [
     {
       "id": "genshin",
@@ -13,11 +13,6 @@
       "gacha_url": "https://gamewith.jp/genshin/article/show/230395",
       "next_date_url": "https://gamewith.jp/genshin/article/show/230395",
       "version": "Ver.7.3",
-      "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
-      "release_date": "1/5",
-      "next_version": "",
-      "date_source": "GameWith（ガチャ開始日）",
-      "date_url": "https://gamewith.jp/genshin/article/show/230395",
       "new_characters": [
         {
           "name": "アナスターシャ【新規】",
@@ -30,6 +25,11 @@
           "url": "https://gamewith.jp/genshin/article/show/565500"
         }
       ],
+      "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
+      "release_date": "1/5",
+      "next_version": "",
+      "date_source": "GameWith（ガチャ開始日）",
+      "date_url": "https://gamewith.jp/genshin/article/show/230395",
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
@@ -48,21 +48,20 @@
         "スカーク": "https://gamewith.jp/genshin/article/show/424273",
         "主人公(氷)": "https://gamewith.jp/genshin/article/show/560437",
         "セノ": "https://gamewith.jp/genshin/article/show/353772",
-        "イネファ": "https://gamewith.jp/genshin/article/show/504401",
-        "フリンズ": "https://gamewith.jp/genshin/article/show/510863",
         "ミティヤ": "https://gamewith.jp/genshin/article/show/565495",
         "スクロース": "https://gamewith.jp/genshin/article/show/230378",
         "兹白": "https://gamewith.jp/genshin/article/show/534265",
         "リンネア": "https://gamewith.jp/genshin/article/show/547664",
-        "ラウマ": "https://gamewith.jp/genshin/article/show/508396",
-        "ネフェル": "https://gamewith.jp/genshin/article/show/510866",
         "ドゥリン": "https://gamewith.jp/genshin/article/show/510865",
         "ニコ": "https://gamewith.jp/genshin/article/show/510857",
         "ベネット": "https://gamewith.jp/genshin/article/show/230381",
         "シュヴルーズ": "https://gamewith.jp/genshin/article/show/424395",
         "モナ": "https://gamewith.jp/genshin/article/show/230377",
         "フリーナ": "https://gamewith.jp/genshin/article/show/407254",
+        "イネファ": "https://gamewith.jp/genshin/article/show/504401",
+        "フリンズ": "https://gamewith.jp/genshin/article/show/510863",
         "イアンサ": "https://gamewith.jp/genshin/article/show/456751",
+        "アリョーシャ": "https://gamewith.jp/genshin/article/show/565494",
         "バレリー": "https://gamewith.jp/genshin/article/show/565499",
         "夢見月瑞希": "https://gamewith.jp/genshin/article/show/481253",
         "ファルカ": "https://gamewith.jp/genshin/article/show/495235",
@@ -70,6 +69,8 @@
         "プルーネ": "https://gamewith.jp/genshin/article/show/553324",
         "シロネン": "https://gamewith.jp/genshin/article/show/456750",
         "イルーガ": "https://gamewith.jp/genshin/article/show/534374",
+        "ラウマ": "https://gamewith.jp/genshin/article/show/508396",
+        "ネフェル": "https://gamewith.jp/genshin/article/show/510866",
         "クレー": "https://gamewith.jp/genshin/article/show/230382",
         "アルレッキーノ": "https://gamewith.jp/genshin/article/show/420288",
         "香菱": "https://gamewith.jp/genshin/article/show/230373",
@@ -82,7 +83,6 @@
         "ディオナ": "https://gamewith.jp/genshin/article/show/235609",
         "ヴァレサ": "https://gamewith.jp/genshin/article/show/485224",
         "フィッシュル": "https://gamewith.jp/genshin/article/show/230379",
-        "アリョーシャ": "https://gamewith.jp/genshin/article/show/565494",
         "楓原万葉": "https://gamewith.jp/genshin/article/show/280280",
         "アルベド": "https://gamewith.jp/genshin/article/show/239750",
         "ナヴィア": "https://gamewith.jp/genshin/article/show/407248",
@@ -195,14 +195,10 @@
             "スカーク",
             "主人公(氷)",
             "セノ",
-            "イネファ",
-            "フリンズ",
             "ミティヤ",
             "スクロース",
             "兹白",
-            "リンネア",
-            "ラウマ",
-            "ネフェル"
+            "リンネア"
           ]
         },
         {
@@ -214,14 +210,19 @@
             "シュヴルーズ",
             "モナ",
             "フリーナ",
+            "イネファ",
+            "フリンズ",
             "イアンサ",
+            "アリョーシャ",
             "バレリー",
             "夢見月瑞希",
             "ファルカ",
             "ファルザン",
             "プルーネ",
             "シロネン",
-            "イルーガ"
+            "イルーガ",
+            "ラウマ",
+            "ネフェル"
           ]
         },
         {
@@ -239,7 +240,6 @@
             "ディオナ",
             "ヴァレサ",
             "フィッシュル",
-            "アリョーシャ",
             "楓原万葉",
             "アルベド",
             "ナヴィア",
@@ -250,9 +250,8 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T07:34:54+09:00",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error",
-      "stale_since": "2026-12-25T07:34:54+09:00"
+      "fetched_at": "2026-12-25T19:29:25+09:00",
+      "error": null
     },
     {
       "id": "starrail",
@@ -265,11 +264,6 @@
       "tier_url": "https://gamewith.jp/houkaistarrail/article/show/387751",
       "next_date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "version": "Ver.4.8",
-      "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
-      "release_date": "1/13",
-      "next_version": "",
-      "date_source": "予測（PU終了日）",
-      "date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "new_characters": [
         {
           "name": "エレン",
@@ -287,6 +281,11 @@
           "url": "https://gamewith.jp/houkaistarrail/article/show/565891"
         }
       ],
+      "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
+      "release_date": "1/13",
+      "next_version": "",
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/houkaistarrail/article/show/396229",
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
@@ -409,7 +408,6 @@
             "不死途",
             "火花",
             "爻光",
-            "長夜月",
             "ヒアンシー"
           ]
         },
@@ -420,8 +418,8 @@
             "遠坂凛",
             "姫子・旅立ち",
             "主人公(愉悦)",
-            "キュレネ",
             "丹恒・騰荒",
+            "長夜月",
             "アーチャー",
             "セイバー",
             "キャストリス",
@@ -437,6 +435,7 @@
           "rank": "S",
           "chars": [
             "ダリア",
+            "キュレネ",
             "ケリュドラ",
             "セイレンス",
             "ファイノン",
@@ -468,7 +467,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:02:48+09:00",
+      "fetched_at": "2026-12-25T19:29:27+09:00",
       "error": null
     },
     {
@@ -481,21 +480,155 @@
       "gamsgo": null,
       "tier_url": "https://gamewith.jp/zenless/452245",
       "next_date_url": "https://gamewith.jp/zenless/452250",
-      "version": "",
-      "release_date": "未定",
+      "version": "Ver.3.4",
+      "new_characters": [
+        {
+          "name": "サンブリンガー",
+          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara63.png",
+          "url": "https://gamewith.jp/zenless/560579"
+        },
+        {
+          "name": "ロビン",
+          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara64.png",
+          "url": "https://gamewith.jp/zenless/582696"
+        }
+      ],
+      "summary": "ゼンレスゾーンゼロ(ゼンゼロ/ZZZ)のアプデ(アップデート)最新情報まとめです。Ver.3.4予告番組で判明したゼンゼロアップデート内容について掲載しています。アプデ/予告番組/生放送ゼンゼロの確認にお役立て下さい。",
+      "release_date": "1/12",
       "next_version": "",
-      "date_source": "",
-      "date_url": "https://gamewith.jp/zenless/457857",
-      "new_characters": [],
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/zenless/452250",
       "leak_characters": [],
       "leak_url": "",
-      "char_links": {},
+      "char_links": {
+        "葉瞬光": "https://gamewith.jp/zenless/525771",
+        "ダイアリン": "https://gamewith.jp/zenless/522882",
+        "ヴェリナ": "https://gamewith.jp/zenless/550723",
+        "レミエール": "https://gamewith.jp/zenless/550725",
+        "サンブリンガー": "https://gamewith.jp/zenless/560579",
+        "儀玄": "https://gamewith.jp/zenless/493803",
+        "セヴェリアン": "https://gamewith.jp/zenless/560560",
+        "ノルムー": "https://gamewith.jp/zenless/550733",
+        "フィオニー": "https://gamewith.jp/zenless/560630",
+        "千夏": "https://gamewith.jp/zenless/538067",
+        "リュシア": "https://gamewith.jp/zenless/514875",
+        "ロクシー": "https://gamewith.jp/zenless/560618",
+        "クラレッタ": "https://gamewith.jp/zenless/560588",
+        "アリア": "https://gamewith.jp/zenless/538068",
+        "シグリッド": "https://gamewith.jp/zenless/560635",
+        "柚葉": "https://gamewith.jp/zenless/502024",
+        "ロビン": "https://gamewith.jp/zenless/582696",
+        "南宮羽": "https://gamewith.jp/zenless/544884",
+        "シーシィア": "https://gamewith.jp/zenless/545038",
+        "プロメイア": "https://gamewith.jp/zenless/551847",
+        "S・ビリー": "https://gamewith.jp/zenless/551848",
+        "星見雅": "https://gamewith.jp/zenless/456806",
+        "アストラ": "https://gamewith.jp/zenless/478723",
+        "ピュロイス": "https://gamewith.jp/zenless/559151",
+        "照": "https://gamewith.jp/zenless/525762",
+        "盤岳": "https://gamewith.jp/zenless/522956",
+        "イドリー": "https://gamewith.jp/zenless/514877",
+        "シード": "https://gamewith.jp/zenless/511371",
+        "アリス": "https://gamewith.jp/zenless/502052",
+        "橘福福": "https://gamewith.jp/zenless/493825",
+        "ビビアン": "https://gamewith.jp/zenless/488727",
+        "トリガー": "https://gamewith.jp/zenless/482972",
+        "ライト": "https://gamewith.jp/zenless/464584",
+        "ジェーン": "https://gamewith.jp/zenless/457229",
+        "オルペウス": "https://gamewith.jp/zenless/511491",
+        "0号アンビー": "https://gamewith.jp/zenless/482934",
+        "イヴリン": "https://gamewith.jp/zenless/478773",
+        "柳": "https://gamewith.jp/zenless/464499",
+        "バーニス": "https://gamewith.jp/zenless/459534",
+        "ライカン": "https://gamewith.jp/zenless/455326",
+        "真斗": "https://gamewith.jp/zenless/514876",
+        "ヒューゴ": "https://gamewith.jp/zenless/489300",
+        "シーザー": "https://gamewith.jp/zenless/459484",
+        "悠真": "https://gamewith.jp/zenless/457556",
+        "ルーシー": "https://gamewith.jp/zenless/455321",
+        "エレン": "https://gamewith.jp/zenless/455323",
+        "リナ": "https://gamewith.jp/zenless/455325",
+        "蒼角": "https://gamewith.jp/zenless/455327",
+        "グレース": "https://gamewith.jp/zenless/455330",
+        "クレタ": "https://gamewith.jp/zenless/455332",
+        "猫又": "https://gamewith.jp/zenless/455333",
+        "ニコ": "https://gamewith.jp/zenless/455336",
+        "青衣": "https://gamewith.jp/zenless/456216",
+        "朱鳶": "https://gamewith.jp/zenless/455322",
+        "11号": "https://gamewith.jp/zenless/455328",
+        "潘引壺": "https://gamewith.jp/zenless/495253",
+        "プルクラ": "https://gamewith.jp/zenless/482935",
+        "セス": "https://gamewith.jp/zenless/457153",
+        "パイパー": "https://gamewith.jp/zenless/455320",
+        "カリン": "https://gamewith.jp/zenless/455324",
+        "ベン": "https://gamewith.jp/zenless/455329",
+        "アンドー": "https://gamewith.jp/zenless/455331",
+        "ビリー": "https://gamewith.jp/zenless/455334",
+        "アンビー": "https://gamewith.jp/zenless/455335"
+      },
       "gacha_url": "https://gamewith.jp/zenless/452250",
-      "summary": "",
-      "tier": [],
-      "banner_chars": [],
-      "fetched_at": "2026-12-25T14:02:48+09:00",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+      "banner_chars": [
+        "サンブリンガー",
+        "ロビン"
+      ],
+      "tier": [
+        {
+          "rank": "SSS",
+          "chars": [
+            "葉瞬光",
+            "ダイアリン",
+            "ヴェリナ",
+            "レミエール",
+            "サンブリンガー"
+          ]
+        },
+        {
+          "rank": "SS",
+          "chars": [
+            "儀玄",
+            "セヴェリアン",
+            "ノルムー",
+            "フィオニー",
+            "千夏",
+            "リュシア",
+            "ロクシー",
+            "クラレッタ",
+            "アリア",
+            "シグリッド"
+          ]
+        },
+        {
+          "rank": "S",
+          "chars": [
+            "柚葉",
+            "ロビン",
+            "南宮羽",
+            "シーシィア",
+            "プロメイア",
+            "S・ビリー",
+            "星見雅",
+            "アストラ"
+          ]
+        },
+        {
+          "rank": "A",
+          "chars": [
+            "ピュロイス",
+            "照",
+            "盤岳",
+            "イドリー",
+            "シード",
+            "アリス",
+            "橘福福",
+            "ビビアン",
+            "トリガー",
+            "ライト",
+            "ジェーン"
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T19:29:29+09:00",
+      "error": null
     },
     {
       "id": "wuwa",
@@ -507,21 +640,154 @@
       "gamsgo": null,
       "tier_url": "https://gamewith.jp/wutheringwaves/449542",
       "next_date_url": "https://gamewith.jp/wutheringwaves/451154",
-      "version": "",
-      "release_date": "未定",
+      "version": "Ver.4.0",
+      "new_characters": [
+        {
+          "name": "アンナ",
+          "img": "https://img.gamewith.jp/article_tools/wutheringwaves/gacha/chara_62.png",
+          "url": "https://gamewith.jp/wutheringwaves/587744"
+        }
+      ],
+      "summary": "鳴潮3.8アプデ情報です。3.8がいつ開催か、Ver3.8はいつ実装か、新キャラ、マップ、配布、音骸、メンテナンス、アップデート情報などを掲載。鳴潮Ver3.8について知りたい方は参考にしてください。",
+      "release_date": "1/14",
       "next_version": "",
-      "date_source": "",
-      "date_url": "https://gamewith.jp/wutheringwaves/456100",
-      "new_characters": [],
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/wutheringwaves/451154",
       "leak_characters": [],
       "leak_url": "",
-      "char_links": {},
+      "char_links": {
+        "凌陽": "https://gamewith.jp/wutheringwaves/449658",
+        "折枝": "https://gamewith.jp/wutheringwaves/456392",
+        "カルロッタ": "https://gamewith.jp/wutheringwaves/474952",
+        "緋雪": "https://gamewith.jp/wutheringwaves/549057",
+        "ルシラー": "https://gamewith.jp/wutheringwaves/531626",
+        "穂穂": "https://gamewith.jp/wutheringwaves/563871",
+        "漂泊者(回折)": "https://gamewith.jp/wutheringwaves/449660",
+        "ヴェリーナ": "https://gamewith.jp/wutheringwaves/449654",
+        "今汐": "https://gamewith.jp/wutheringwaves/452461",
+        "ショアキーパー": "https://gamewith.jp/wutheringwaves/458824",
+        "フィービー": "https://gamewith.jp/wutheringwaves/474934",
+        "ザンニー": "https://gamewith.jp/wutheringwaves/474942",
+        "リンネー": "https://gamewith.jp/wutheringwaves/531627",
+        "リューク・ヘルセン": "https://gamewith.jp/wutheringwaves/531629",
+        "ルーシー": "https://gamewith.jp/wutheringwaves/560241",
+        "リリー": "https://gamewith.jp/wutheringwaves/580545",
+        "鑑心": "https://gamewith.jp/wutheringwaves/449659",
+        "忌炎": "https://gamewith.jp/wutheringwaves/449656",
+        "漂泊者(気動)": "https://gamewith.jp/wutheringwaves/490555",
+        "シャコンヌ": "https://gamewith.jp/wutheringwaves/490558",
+        "カルテジア": "https://gamewith.jp/wutheringwaves/481518",
+        "ユーノ": "https://gamewith.jp/wutheringwaves/501174",
+        "仇遠": "https://gamewith.jp/wutheringwaves/501173",
+        "シグリカ": "https://gamewith.jp/wutheringwaves/531628",
+        "清宵": "https://gamewith.jp/wutheringwaves/563876",
+        "漂泊者(消滅)": "https://gamewith.jp/wutheringwaves/451196",
+        "ツバキ": "https://gamewith.jp/wutheringwaves/452887",
+        "ロココ": "https://gamewith.jp/wutheringwaves/474938",
+        "カンタレラ": "https://gamewith.jp/wutheringwaves/485602",
+        "フローヴァ": "https://gamewith.jp/wutheringwaves/499257",
+        "千咲": "https://gamewith.jp/wutheringwaves/501172",
+        "秧秧・玄翎": "https://gamewith.jp/wutheringwaves/563870",
+        "アンコ": "https://gamewith.jp/wutheringwaves/449653",
+        "長離": "https://gamewith.jp/wutheringwaves/452584",
+        "ブラント": "https://gamewith.jp/wutheringwaves/474933",
+        "ルパ": "https://gamewith.jp/wutheringwaves/496715",
+        "ガルブレーナ": "https://gamewith.jp/wutheringwaves/501176",
+        "モーニエ": "https://gamewith.jp/wutheringwaves/531625",
+        "エイメス": "https://gamewith.jp/wutheringwaves/537983",
+        "ダーニャ": "https://gamewith.jp/wutheringwaves/549462",
+        "景燃": "https://gamewith.jp/wutheringwaves/563875",
+        "アンナ": "https://gamewith.jp/wutheringwaves/587744",
+        "カカロ": "https://gamewith.jp/wutheringwaves/449657",
+        "吟霖": "https://gamewith.jp/wutheringwaves/449655",
+        "相里要": "https://gamewith.jp/wutheringwaves/456411",
+        "オーガスタ": "https://gamewith.jp/wutheringwaves/501175",
+        "レベッカ": "https://gamewith.jp/wutheringwaves/560238",
+        "漂泊者(電導)": "https://gamewith.jp/wutheringwaves/565555",
+        "心": "https://gamewith.jp/wutheringwaves/563877",
+        "鎖暝": "https://gamewith.jp/wutheringwaves/563874",
+        "散華": "https://gamewith.jp/wutheringwaves/449650",
+        "白芷": "https://gamewith.jp/wutheringwaves/449646",
+        "釉瑚": "https://gamewith.jp/wutheringwaves/458822",
+        "アールト": "https://gamewith.jp/wutheringwaves/449647",
+        "秧秧": "https://gamewith.jp/wutheringwaves/449645",
+        "丹瑾": "https://gamewith.jp/wutheringwaves/449651",
+        "桃祈": "https://gamewith.jp/wutheringwaves/449648",
+        "モルトフィー": "https://gamewith.jp/wutheringwaves/449649",
+        "熾霞": "https://gamewith.jp/wutheringwaves/449644",
+        "淵武": "https://gamewith.jp/wutheringwaves/449652",
+        "灯灯": "https://gamewith.jp/wutheringwaves/463901",
+        "卜霊": "https://gamewith.jp/wutheringwaves/503941"
+      },
       "gacha_url": "https://gamewith.jp/wutheringwaves/451154",
-      "summary": "",
-      "tier": [],
-      "banner_chars": [],
-      "fetched_at": "2026-12-25T14:02:49+09:00",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+      "banner_chars": [
+        "アンナ"
+      ],
+      "tier": [
+        {
+          "rank": "SS",
+          "chars": [
+            "緋雪",
+            "穂穂",
+            "ショアキーパー",
+            "リンネー",
+            "リリー",
+            "清宵",
+            "千咲",
+            "秧秧・玄翎",
+            "モーニエ",
+            "エイメス",
+            "景燃",
+            "アンナ",
+            "心",
+            "鎖暝"
+          ]
+        },
+        {
+          "rank": "S+",
+          "chars": [
+            "ルシラー",
+            "ヴェリーナ",
+            "リューク・ヘルセン",
+            "ユーノ",
+            "仇遠",
+            "シグリカ",
+            "フローヴァ",
+            "ルパ",
+            "ダーニャ",
+            "レベッカ"
+          ]
+        },
+        {
+          "rank": "S",
+          "chars": [
+            "ルーシー",
+            "シャコンヌ",
+            "カルテジア",
+            "長離",
+            "ガルブレーナ",
+            "オーガスタ",
+            "卜霊"
+          ]
+        },
+        {
+          "rank": "A+",
+          "chars": [
+            "カルロッタ",
+            "今汐",
+            "フィービー",
+            "ザンニー",
+            "漂泊者(気動)",
+            "カンタレラ",
+            "ブラント",
+            "漂泊者(電導)",
+            "散華",
+            "モルトフィー"
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T19:29:32+09:00",
+      "error": null
     },
     {
       "id": "endfield",
@@ -678,7 +944,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:02:52+09:00",
+      "fetched_at": "2026-12-25T19:29:35+09:00",
       "error": null
     },
     {
@@ -692,20 +958,99 @@
       "tier_url": "https://gamewith.jp/nte/555589",
       "next_date_url": "https://gamewith.jp/nte/556586",
       "gacha_url": "https://gamewith.jp/nte/556586",
-      "version": "",
-      "release_date": "未定",
+      "version": "Ver.1.6",
+      "new_characters": [
+        {
+          "name": "ニーシャ",
+          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_27.png",
+          "url": "https://gamewith.jp/nte/596043"
+        }
+      ],
+      "summary": "NTEのアップデート最新情報まとめです。NTEアプデの日付や時間、補填内容やアプデ内容などを掲載。NTE(ネバエバ)のアップデート情報の確認にお役立て下さい。",
+      "release_date": "1/13",
       "next_version": "",
-      "date_source": "",
-      "date_url": "https://gamewith.jp/nte/560488",
-      "new_characters": [],
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/nte/556586",
       "leak_characters": [],
       "leak_url": "",
-      "char_links": {},
-      "summary": "",
-      "tier": [],
-      "banner_chars": [],
-      "fetched_at": "2026-12-25T14:02:52+09:00",
-      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+      "char_links": {
+        "ニーシャ": "https://gamewith.jp/nte/596043",
+        "Exe": "https://gamewith.jp/nte/590481",
+        "イェルム": "https://gamewith.jp/nte/586763",
+        "明音凛": "https://gamewith.jp/nte/573344",
+        "クロバネ": "https://gamewith.jp/nte/573339",
+        "リンコ": "https://gamewith.jp/nte/567727",
+        "残虹": "https://gamewith.jp/nte/567583",
+        "イロヒ": "https://gamewith.jp/nte/563075",
+        "真紅": "https://gamewith.jp/nte/562926",
+        "カオス": "https://gamewith.jp/nte/561676",
+        "レクイエム": "https://gamewith.jp/nte/559773",
+        "ほとり(潯)": "https://gamewith.jp/nte/559752",
+        "海月": "https://gamewith.jp/nte/557062",
+        "ナナリ": "https://gamewith.jp/nte/555738",
+        "ミント": "https://gamewith.jp/nte/555737",
+        "アドレー": "https://gamewith.jp/nte/555736",
+        "翳": "https://gamewith.jp/nte/555735",
+        "ハニア": "https://gamewith.jp/nte/555734",
+        "エドガー": "https://gamewith.jp/nte/555733",
+        "ちぃちゃん": "https://gamewith.jp/nte/555732",
+        "ハソール": "https://gamewith.jp/nte/555731",
+        "九原": "https://gamewith.jp/nte/555730",
+        "ファルディーヤ": "https://gamewith.jp/nte/555729",
+        "早霧": "https://gamewith.jp/nte/555728",
+        "白蔵": "https://gamewith.jp/nte/555727",
+        "ダフォディール": "https://gamewith.jp/nte/555726",
+        "異能者・零": "https://gamewith.jp/nte/555725"
+      },
+      "banner_chars": [
+        "ニーシャ"
+      ],
+      "tier": [
+        {
+          "rank": "SS",
+          "chars": [
+            "ニーシャ",
+            "Exe",
+            "イェルム",
+            "明音凛",
+            "クロバネ",
+            "リンコ",
+            "残虹",
+            "イロヒ",
+            "真紅"
+          ]
+        },
+        {
+          "rank": "S+",
+          "chars": [
+            "レクイエム",
+            "ナナリ",
+            "早霧",
+            "ダフォディール",
+            "異能者・零"
+          ]
+        },
+        {
+          "rank": "S",
+          "chars": [
+            "カオス",
+            "ほとり(潯)",
+            "ハニア"
+          ]
+        },
+        {
+          "rank": "A+",
+          "chars": [
+            "ちぃちゃん",
+            "ハソール",
+            "九原",
+            "ファルディーヤ",
+            "白蔵"
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T19:29:38+09:00",
+      "error": null
     },
     {
       "id": "p5x",
@@ -719,11 +1064,6 @@
       "next_date_url": "https://gamewith.jp/p5x",
       "manual_date": "7/16",
       "version": "Ver.5.1",
-      "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.5.1・5.2のアプデ内容・ロードマップ確認にお役立てください。",
-      "release_date": "12/31",
-      "next_version": "",
-      "date_source": "予測（PU終了日）",
-      "date_url": "https://gamewith.jp/p5x",
       "new_characters": [
         {
           "name": "コロマル",
@@ -756,6 +1096,11 @@
           "url": "https://gamewith.jp/p5x/504824"
         }
       ],
+      "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.5.1・5.2のアプデ内容・ロードマップ確認にお役立てください。",
+      "release_date": "12/31",
+      "next_version": "",
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/p5x",
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
@@ -898,7 +1243,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:03:00+09:00",
+      "fetched_at": "2026-12-25T19:29:40+09:00",
       "error": null
     },
     {
@@ -1049,7 +1394,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:03:05+09:00",
+      "fetched_at": "2026-12-25T19:29:45+09:00",
       "error": null
     },
     {
@@ -1064,11 +1409,6 @@
       "next_date_url": "https://gamewith.jp/trickcal/",
       "gacha_url": "https://gamewith.jp/trickcal/522382",
       "version": "",
-      "summary": "トリッカルの最強キャラランキングです。トリッカル最強Tier表や強いキャラの評価などを掲載。トリッカル最強キャラランキングの参考にお役立てください。",
-      "release_date": "未定",
-      "next_version": "",
-      "date_source": "",
-      "date_url": "https://gamewith.jp/trickcal/522382",
       "new_characters": [
         {
           "name": "オパール",
@@ -1076,6 +1416,11 @@
           "url": "https://gamewith.jp/trickcal/595644"
         }
       ],
+      "summary": "トリッカルの最強キャラランキングです。トリッカル最強Tier表や強いキャラの評価などを掲載。トリッカル最強キャラランキングの参考にお役立てください。",
+      "release_date": "12/31",
+      "next_version": "",
+      "date_source": "予測（PU終了日）",
+      "date_url": "https://gamewith.jp/trickcal/",
       "leak_characters": [],
       "leak_url": "",
       "char_links": {
@@ -1220,7 +1565,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:03:13+09:00",
+      "fetched_at": "2026-12-25T19:29:48+09:00",
       "error": null
     },
     {
@@ -1352,7 +1697,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:03:15+09:00",
+      "fetched_at": "2026-12-25T19:29:49+09:00",
       "error": null
     },
     {
@@ -1485,7 +1830,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-25T14:03:18+09:00",
+      "fetched_at": "2026-12-25T19:29:51+09:00",
       "error": null
     }
   ]

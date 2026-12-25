@@ -12,6 +12,52 @@ class FixedDateTime(datetime):
 
 
 class GachaScheduleTests(unittest.TestCase):
+    def test_body_dates_across_year_boundary(self):
+        for day in [(2026, 12, 25), (2027, 1, 2)]:
+            with patch.object(server, "datetime", wraps=datetime) as clock:
+                clock.now.return_value = datetime(*day, tzinfo=server.JST)
+                for text, expected in [
+                    ("ピックアップガチャスケジュール全期間：12/2~1/12", "1/12"),
+                    ("新キャラ「ニーシャ」が実装 開催期間 12/23(水)アプデ後～1/13(水)06:59", "1/13"),
+                    ("ガチャ情報【前半】12/22(火)~アンナ【後半】1/14(木)~ルシェル", "1/14"),
+                    ("イベント開催期間12/24～1/6", ""),
+                    ("ガチャ開催期間12/1～12/10", ""),
+                ]:
+                    self.assertEqual(server.banner_end_in_text(text), expected)
+
+    @patch("server.datetime", FixedDateTime)
+    def test_news_failure_still_checks_gacha(self):
+        source = {"id": "test", "url": "news", "next_date_url": "home", "gacha_url": "gacha"}
+        table = ("<tr><td>愛用カードガチャ</td><td>★★★★・〜11/17</td></tr>"
+                 "<tr><td>オパールピックアップガチャ</td><td>★★★★★〜11/20 10:59</td></tr>")
+        with patch.object(server, "http_get", side_effect=[OSError("offline"), "", table]):
+            game = server.refresh_one(source)
+        self.assertIsNone(game["error"])
+        self.assertEqual((game["release_date"], game["date_url"]), ("11/20", "gacha"))
+
+    @patch("server.datetime", FixedDateTime)
+    def test_consecutive_outages_keep_valid_cache(self):
+        source = {"id": "test", "url": "news", "next_date_url": "home"}
+        game = {"release_date": "11/20", "fetched_at": "2026-11-14", "tier": [{"rank": "SS"}]}
+        with patch.object(server, "http_get", side_effect=OSError("offline")):
+            for _ in range(2):
+                game = server.refresh_one(source, game)
+                self.assertTrue(game["error"])
+                self.assertEqual(game["release_date"], "11/20")
+                self.assertEqual(game["stale_since"], "2026-11-14")
+                self.assertEqual(game["tier"], [{"rank": "SS"}])
+
+    def test_http_500_retry(self):
+        url = "https://example.org/"
+        error = server.urllib.error.HTTPError(url, 500, "temporary", {}, None)
+        with patch.object(server.time, "sleep"), patch.object(server.urllib.request, "urlopen") as get:
+            response = unittest.mock.MagicMock()
+            response.__enter__.return_value.read.return_value = b"ok"
+            get.side_effect = [error, response]
+            self.assertEqual(server.http_get(url), "ok")
+            self.assertEqual(get.call_count, 2)
+
+
     def test_endfield_schedule_across_new_year(self):
         toc = '<a href="#hl_2">次のガチャ更新予定は1月7日以降</a>'
         heading = '<h2 id="hl_2">次のガチャ更新予定は1月7日</h2>'

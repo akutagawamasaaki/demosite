@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -863,6 +864,35 @@ def genshin_schedule_date(html):
     return None
 
 
+def banner_end_in_text(html):
+    """ガチャ表の終了日だけの行や、本文にある現行ガチャ期間を読む。"""
+    dates = []
+    for row in re.findall(r"(?is)<tr\b.*?</tr>", html):
+        text = _clean(row)
+        if "ガチャ" not in text or re.search("武器|愛用カード|使徒選択|恒常|モチーフ", text):
+            continue
+        match = re.search(r"ガチャ[★☆・\s]*[〜～~]\s*(\d{1,2})[月/](\d{1,2})", text)
+        if match:
+            dates.append(f"{int(match[1])}/{int(match[2])}")
+    body = _clean(re.sub(r"(?is)<(script|style)\b.*?</\1>", "", html))
+    today = datetime.now(JST).date()
+    periods = re.findall(r"(?:ガチャ|ピックアップ|新キャラ|復刻キャラ)[^。]{0,25}?(?:全期間|開催期間|期間)[：:\s】]*"
+                         r"(\d{1,2})[/月](\d{1,2})日?[^。〜～~]{0,12}[〜～~]\s*"
+                         r"(\d{1,2})[/月](\d{1,2})", body)
+    periods += re.findall(r"ガチャ情報\s*【前半】(\d{1,2})/(\d{1,2})[^。]{0,180}?【後半】(\d{1,2})/(\d{1,2})", body)
+    for period in periods:
+        sm, sd, em, ed = map(int, period)
+        year = today.year - (sm - today.month > 6)
+        try:
+            start = datetime(year, sm, sd).date()
+            end = datetime(year + (em < sm), em, ed).date()
+        except ValueError:
+            continue
+        if start <= today <= end:
+            dates.append(f"{em}/{ed}")
+    return _pick_future(dates)
+
+
 def pu_end_date(html):
     """次回アップデートの予測日を取り出す。戻り値: "M/D"（無ければ ""）。
 
@@ -1242,9 +1272,15 @@ def latest_chars(html):
 
 def http_get(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read()
-    return raw.decode("utf-8", errors="replace")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (500, 502, 503, 504) or attempt == 2:
+                raise
+            exc.close()
+            time.sleep(2 ** attempt)
 
 
 # gamsgo のリーク記事は直叩きで 500 になることがあり、ブログトップ経由でないと
@@ -1379,42 +1415,52 @@ def refresh_one(source, prev=None):
     prev = _clear_leaks(prev) if prev else None
     g = dict(source)
     provider = source.get("provider", "gamewith")
+    pages, failures = {}, {}
+
+    def read_page(url):
+        if not url:
+            return ""
+        if url not in pages:
+            try:
+                pages[url] = http_get(url)
+            except OSError as exc:
+                failures[url] = f"{type(exc).__name__}: {exc}"
+                print(f"{url}: {failures[url]}", file=sys.stderr)
+                pages[url] = ""
+        return pages[url]
+
     try:
-        # 更新ページ（バージョン・スケジュール）の解析は GameWith 提供のみ
-        gw_next, gw_chars, gw_new = None, [], []
-        announced = ""
-        if provider == "gamewith":
-            update_html = http_get(source["url"])
+        gw_next, announced = None, ""
+        update_html = read_page(source["url"]) if provider == "gamewith" else ""
+        if update_html:
             if source.get("id") == "starrail":
                 announced = starrail_update_date(update_html)
             parsed = parse_gamewith(update_html)
             gw_next = parsed.pop("gw_next", None)
-            gw_new = parsed.pop("new_characters", [])  # 更新ページの新キャラ（名前＋画像）
-            gw_chars = [c["name"] for c in gw_new]
             g.update(parsed)
         else:
-            g.update({"version": "", "summary": ""})
+            for key in ("version", "summary"):
+                g[key] = (prev or {}).get(key, "")
 
-        curm = re.search(r"(\d+\.\d+)", g.get("version", ""))
-        cur = curm.group(1) if curm else source.get("ver_hint", "")
         next_ver, release, date_source, date_url = "", "未定", "", source["url"]
 
         # 配信予定日は攻略サイトの次回日・現行PU終了日から取得する。
-        pu = ""
-        nd_html = None
+        nd_html = read_page(source.get("next_date_url"))
         silver_names = []
-        if source.get("next_date_url"):
-            try:
-                nd_html = http_get(source["next_date_url"])
-                if source["id"] == "silverpalace":
-                    silver_names, pu = silverpalace_banner(nd_html)
-                else:
-                    pu = pu_end_date(nd_html)
-            except Exception:  # noqa: BLE001
-                nd_html, pu = None, ""
-
-        # ガチャの最新キャラはティアページの「最新キャラ」節から構成する（後段）。
-        new_chars = []
+        if source["id"] == "silverpalace":
+            silver_names, pu = silverpalace_banner(nd_html)
+        else:
+            pu = pu_end_date(nd_html)
+        pu_url = source.get("next_date_url")
+        if provider == "gamewith" and not pu:
+            for url in dict.fromkeys((pu_url, source.get("gacha_url"), source["url"])):
+                page = read_page(url)
+                pu = banner_end_in_text(page)
+                if not pu and url == source.get("gacha_url") and url != pu_url:
+                    pu = pu_end_date(page)
+                if pu:
+                    pu_url = url
+                    break
 
         schedule = None
         if nd_html and source.get("id") == "genshin":
@@ -1435,12 +1481,14 @@ def refresh_one(source, prev=None):
             release, date_source = source["manual_date"], "手動（予測）"
         # 次回配信予定リンクは攻略サイトへ。
         # 優先: ガチャスケジュール → 次回日ページ → 更新まとめページ。
-        if not announced:
-            date_url = source.get("gacha_url") or source.get("next_date_url") or source["url"]
+        if schedule:
+            date_url = source["next_date_url"]
+        elif not announced and not gw_next:
+            date_url = pu_url or source.get("gacha_url") or source["url"]
 
         g.update({"release_date": release, "next_version": next_ver,
                   "date_source": date_source, "date_url": date_url,
-                  "new_characters": new_chars, "leak_characters": [],
+                  "new_characters": [], "leak_characters": [],
                   "leak_url": "", "char_links": {},
                   "gacha_url": source.get("gacha_url") or source.get("next_date_url") or ""})
 
@@ -1448,7 +1496,7 @@ def refresh_one(source, prev=None):
         # 赤字対象（現行の新規・復刻キャラ）はティアページの「最新キャラ」節から取る。
         if source.get("tier_url"):
             try:
-                tier_html = http_get(source["tier_url"])
+                tier_html = read_page(source["tier_url"])
                 if provider == "gamerch":
                     tier = parse_tier_gamerch(tier_html)
                     g["char_links"] = _tier_links_gamerch(tier_html)
@@ -1456,7 +1504,7 @@ def refresh_one(source, prev=None):
                     # キャラページリンクはランキングの char_links から補完する。
                     gp_url = source.get("gacha_url") or source.get("next_date_url") or source["url"]
                     try:
-                        picks = gamerch_pickup_chars(http_get(gp_url))
+                        picks = gamerch_pickup_chars(read_page(gp_url))
                     except Exception:  # noqa: BLE001
                         picks = []
                     for c in picks:
@@ -1470,7 +1518,7 @@ def refresh_one(source, prev=None):
                     g["char_links"] = _df2_tier_links(tier_html)
                     # キャラガチャ: wikiru のピックアップ訪問（SSR）。名前・画像・リンクを持つ。
                     try:
-                        g["new_characters"] = parse_df2_pickup(http_get(source["gacha_url"])) \
+                        g["new_characters"] = parse_df2_pickup(read_page(source["gacha_url"])) \
                             if source.get("gacha_url") else []
                     except Exception:  # noqa: BLE001
                         g["new_characters"] = []
@@ -1490,7 +1538,7 @@ def refresh_one(source, prev=None):
                             if source["id"] == "silverpalace":
                                 gh, names = nd_html or "", silver_names
                             else:
-                                gh = http_get(source["gacha_url"])
+                                gh = read_page(source["gacha_url"])
                                 names = game8_gacha_chars(gh)
                             gimg = _game8_icon_map(gh)
                         except Exception:  # noqa: BLE001
@@ -1515,7 +1563,7 @@ def refresh_one(source, prev=None):
                     names = []
                     if source.get("gacha_url"):
                         try:
-                            names = gacha_chars(http_get(source["gacha_url"]))
+                            names = gacha_chars(read_page(source["gacha_url"]))
                         except Exception:  # noqa: BLE001
                             names = []
                     if not names and nd_html:
@@ -1561,14 +1609,21 @@ def refresh_one(source, prev=None):
 
         g["fetched_at"] = now_iso()
         g["error"] = None
+        if release == "未定" and any(url in failures for url in (source["url"], source.get("next_date_url"), source.get("gacha_url"))):
+            g["error"] = next(iter(failures.values()))
+            if prev and prev.get("release_date") and _pick_future([prev["release_date"]]):
+                for key in ("release_date", "date_source", "date_url", "next_version"):
+                    if key in prev:
+                        g[key] = prev[key]
+                g["stale_since"] = prev.get("stale_since") or prev.get("fetched_at")
     except Exception as e:  # noqa: BLE001
         err = f"{type(e).__name__}: {e}"
         # 前回の正常データがあれば保持し、エラーで上書きしない。
-        if prev and not prev.get("error") and prev.get("release_date") not in (None, "", "未定"):
+        if prev:
             g = dict(prev)
             g.update({k: source[k] for k in source})  # ソース定義は最新に追従
             g["error"] = err
-            g["stale_since"] = prev.get("fetched_at")
+            g["stale_since"] = prev.get("stale_since") or prev.get("fetched_at")
             return g
         g.update({"version": "", "release_date": "未定", "next_version": "",
                   "date_source": "", "date_url": source.get("url", ""),
