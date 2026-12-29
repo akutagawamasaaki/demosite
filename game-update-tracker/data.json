@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:42:26+09:00",
+  "updated_at": "2026-12-30T08:13:54+09:00",
   "games": [
     {
       "id": "genshin",
@@ -250,7 +250,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:11+09:00",
+      "fetched_at": "2026-12-30T08:13:35+09:00",
       "error": null
     },
     {
@@ -467,7 +467,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:12+09:00",
+      "fetched_at": "2026-12-30T08:13:36+09:00",
       "error": null
     },
     {
@@ -627,7 +627,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:14+09:00",
+      "fetched_at": "2026-12-30T08:13:37+09:00",
       "error": null
     },
     {
@@ -786,7 +786,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:15+09:00",
+      "fetched_at": "2026-12-30T08:13:39+09:00",
       "error": null
     },
     {
@@ -825,9 +825,10 @@
         "おすすめ図面": "https://game8.jp/arknights-endfield/758293",
         "廃ダムMAP": "https://game8.jp/arknights-endfield/845602",
         "陣の建設": "https://game8.jp/arknights-endfield/845519",
-        "ロッシ": "https://game8.jp/arknights-endfield/763862",
-        "ミミノ": "https://game8.jp/arknights-endfield/844566",
+        "ナンチー": "https://game8.jp/arknights-endfield/865006",
+        "ワルファリン": "https://game8.jp/arknights-endfield/864932",
         "Ver.2.0": "https://game8.jp/arknights-endfield/863957",
+        "ミミノ": "https://game8.jp/arknights-endfield/844566",
         "ミンホ": "https://game8.jp/arknights-endfield/822406",
         "前衛": "https://game8.jp/arknights-endfield/707770",
         "電磁": "https://game8.jp/arknights-endfield/707780",
@@ -847,6 +848,7 @@
         "先鋒": "https://game8.jp/arknights-endfield/750794",
         "カミーユ": "https://game8.jp/arknights-endfield/785264",
         "灼熱": "https://game8.jp/arknights-endfield/707775",
+        "ロッシ": "https://game8.jp/arknights-endfield/763862",
         "物理": "https://game8.jp/arknights-endfield/707776",
         "イヴォンヌ": "https://game8.jp/arknights-endfield/687521",
         "ミ・フ": "https://game8.jp/arknights-endfield/768616",
@@ -945,7 +947,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:17+09:00",
+      "fetched_at": "2026-12-30T08:13:40+09:00",
       "error": null
     },
     {
@@ -1050,7 +1052,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:18+09:00",
+      "fetched_at": "2026-12-30T08:13:43+09:00",
       "error": null
     },
     {
@@ -1244,7 +1246,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:19+09:00",
+      "fetched_at": "2026-12-30T08:13:44+09:00",
       "error": null
     },
     {
@@ -1395,7 +1397,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:22+09:00",
+      "fetched_at": "2026-12-30T08:13:48+09:00",
       "error": null
     },
     {
@@ -1566,7 +1568,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:23+09:00",
+      "fetched_at": "2026-12-30T08:13:50+09:00",
       "error": null
     },
     {
@@ -1698,7 +1700,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:24+09:00",
+      "fetched_at": "2026-12-30T08:13:52+09:00",
       "error": null
     },
     {
@@ -1831,7 +1833,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-29T23:42:26+09:00",
+      "fetched_at": "2026-12-30T08:13:53+09:00",
       "error": null
     }
   ]
