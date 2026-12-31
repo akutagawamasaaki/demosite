@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:01:37+09:00",
+  "updated_at": "2027-01-01T08:15:34+09:00",
   "games": [
     {
       "id": "genshin",
@@ -15,14 +15,9 @@
       "version": "Ver.7.3",
       "new_characters": [
         {
-          "name": "アナスターシャ【新規】",
-          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_135.png",
-          "url": "https://gamewith.jp/genshin/article/show/565492"
-        },
-        {
-          "name": "ダニカ【新規】",
-          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_132.png",
-          "url": "https://gamewith.jp/genshin/article/show/565500"
+          "name": "ファルカ",
+          "img": "https://img.gamewith.jp/article_tools/genshin/gacha/chara_107.png",
+          "url": "https://gamewith.jp/genshin/article/show/495235"
         }
       ],
       "summary": "原神(げんしん)のアプデ(アップデート)7.3内容まとめです。原神アプデ7.3がいつ(時間/予定)始まるかはもちろん、新キャラ/復刻ガチャ内容を掲載。",
@@ -166,8 +161,7 @@
         "カーヴェ": "https://gamewith.jp/genshin/article/show/370602"
       },
       "banner_chars": [
-        "アナスターシャ【新規】",
-        "ダニカ【新規】",
+        "ファルカ",
         "アナスターシャ",
         "ダニカ"
       ],
@@ -250,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:14+09:00",
+      "fetched_at": "2027-01-01T08:15:12+09:00",
       "error": null
     },
     {
@@ -276,9 +270,9 @@
           "url": "https://gamewith.jp/houkaistarrail/article/show/585637"
         },
         {
-          "name": "水着ロビン",
-          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_91_c.png",
-          "url": "https://gamewith.jp/houkaistarrail/article/show/565891"
+          "name": "水着アベンチュリン",
+          "img": "https://img.gamewith.jp/article_tools/houkaistarrail/gacha/i_92_c.png",
+          "url": "https://gamewith.jp/houkaistarrail/article/show/565894"
         }
       ],
       "summary": "崩壊スターレイル(スタレ)のアップデート情報まとめです。最新バージョンのアップデート情報をまとめています。スタレアプデ情報の確認にお役立て下さい。",
@@ -390,7 +384,7 @@
       "banner_chars": [
         "エレン",
         "アストラ",
-        "水着ロビン"
+        "水着アベンチュリン"
       ],
       "tier": [
         {
@@ -467,7 +461,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:17+09:00",
+      "fetched_at": "2027-01-01T08:15:14+09:00",
       "error": null
     },
     {
@@ -627,7 +621,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:19+09:00",
+      "fetched_at": "2027-01-01T08:15:15+09:00",
       "error": null
     },
     {
@@ -786,7 +780,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:21+09:00",
+      "fetched_at": "2027-01-01T08:15:17+09:00",
       "error": null
     },
     {
@@ -947,7 +941,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:23+09:00",
+      "fetched_at": "2027-01-01T08:15:20+09:00",
       "error": null
     },
     {
@@ -964,9 +958,9 @@
       "version": "Ver.1.6",
       "new_characters": [
         {
-          "name": "ニーシャ",
-          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_27.png",
-          "url": "https://gamewith.jp/nte/596043"
+          "name": "イロヒ",
+          "img": "https://img.gamewith.jp/article_tools/nte/gacha/chara_20.png",
+          "url": "https://gamewith.jp/nte/563075"
         }
       ],
       "summary": "NTEのアップデート最新情報まとめです。NTEアプデの日付や時間、補填内容やアプデ内容などを掲載。NTE(ネバエバ)のアップデート情報の確認にお役立て下さい。",
@@ -1006,6 +1000,7 @@
         "異能者・零": "https://gamewith.jp/nte/555725"
       },
       "banner_chars": [
+        "イロヒ",
         "ニーシャ"
       ],
       "tier": [
@@ -1052,7 +1047,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:25+09:00",
+      "fetched_at": "2027-01-01T08:15:22+09:00",
       "error": null
     },
     {
@@ -1069,14 +1064,14 @@
       "version": "Ver.5.1",
       "new_characters": [
         {
-          "name": "コロマル",
-          "img": null,
-          "url": null
+          "name": "エリザベス",
+          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_62.png?8?8",
+          "url": "https://gamewith.jp/p5x/595704"
         },
         {
-          "name": "YUI・MUSUBI",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_53.png?8?8",
-          "url": "https://gamewith.jp/p5x/575040"
+          "name": "暴走クローザー",
+          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_60.png?8?8",
+          "url": "https://gamewith.jp/p5x/592088"
         },
         {
           "name": "結城理",
@@ -1087,11 +1082,6 @@
           "name": "片山久未",
           "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_52.png?8?8",
           "url": "https://gamewith.jp/p5x/506584"
-        },
-        {
-          "name": "ブイ",
-          "img": "https://img.gamewith.jp/article_tools/p5x/gacha/chara_19.png?8?8",
-          "url": "https://gamewith.jp/p5x/504824"
         }
       ],
       "summary": "ペルソナ5X(P5X)のアップデートの最新情報まとめです。ペルソナ5Xアプデ内容と今後の予定・やり方を掲載。Ver.5.1・5.2のアプデ内容・ロードマップ確認にお役立てください。",
@@ -1164,16 +1154,14 @@
         "新井素羽": "https://gamewith.jp/p5x/504840",
         "ルフェル": "https://gamewith.jp/p5x/504841",
         "主人公": "https://gamewith.jp/p5x/504842",
-        "ブイ": "https://gamewith.jp/p5x/504824"
+        "暴走クローザー": "https://gamewith.jp/p5x/592088"
       },
       "gacha_url": "https://gamewith.jp/p5x",
       "banner_chars": [
-        "コロマル",
-        "YUI・MUSUBI",
+        "エリザベス",
+        "暴走クローザー",
         "結城理",
-        "片山久未",
-        "ブイ",
-        "エリザベス"
+        "片山久未"
       ],
       "tier": [
         {
@@ -1240,7 +1228,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:27+09:00",
+      "fetched_at": "2027-01-01T08:15:24+09:00",
       "error": null
     },
     {
@@ -1391,7 +1379,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:31+09:00",
+      "fetched_at": "2027-01-01T08:15:28+09:00",
       "error": null
     },
     {
@@ -1411,10 +1399,15 @@
           "name": "ラン",
           "img": "https://img.gamewith.jp/article_tools/trickcal/gacha/i_c_87.png",
           "url": "https://gamewith.jp/trickcal/596275"
+        },
+        {
+          "name": "純粋性格",
+          "img": null,
+          "url": null
         }
       ],
       "summary": "トリッカルの最強キャラランキングです。トリッカル最強Tier表や強いキャラの評価などを掲載。トリッカル最強キャラランキングの参考にお役立てください。",
-      "release_date": "1/28",
+      "release_date": "1/14",
       "next_version": "",
       "date_source": "予測（PU終了日）",
       "date_url": "https://gamewith.jp/trickcal/",
@@ -1510,7 +1503,8 @@
         "ラン": "https://gamewith.jp/trickcal/596275"
       },
       "banner_chars": [
-        "ラン"
+        "ラン",
+        "純粋性格"
       ],
       "tier": [
         {
@@ -1563,7 +1557,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:33+09:00",
+      "fetched_at": "2027-01-01T08:15:30+09:00",
       "error": null
     },
     {
@@ -1695,7 +1689,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:35+09:00",
+      "fetched_at": "2027-01-01T08:15:32+09:00",
       "error": null
     },
     {
@@ -1828,7 +1822,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-31T23:01:37+09:00",
+      "fetched_at": "2027-01-01T08:15:34+09:00",
       "error": null
     }
   ]
