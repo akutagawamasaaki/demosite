@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:15:34+09:00",
+  "updated_at": "2027-01-01T14:52:34+09:00",
   "games": [
     {
       "id": "genshin",
@@ -244,7 +244,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:12+09:00",
+      "fetched_at": "2027-01-01T14:51:34+09:00",
       "error": null
     },
     {
@@ -461,7 +461,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:14+09:00",
+      "fetched_at": "2027-01-01T14:51:43+09:00",
       "error": null
     },
     {
@@ -485,6 +485,16 @@
           "name": "ロビン",
           "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara64.png",
           "url": "https://gamewith.jp/zenless/582696"
+        },
+        {
+          "name": "カフカ",
+          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara65.png",
+          "url": "https://gamewith.jp/zenless/582698"
+        },
+        {
+          "name": "アリス",
+          "img": "https://img.gamewith.jp/article_tools/zenless/gacha/chara38.png",
+          "url": "https://gamewith.jp/zenless/502052"
         }
       ],
       "summary": "ゼンレスゾーンゼロ(ゼンゼロ/ZZZ)のアプデ(アップデート)最新情報まとめです。Ver.3.5予告番組で判明したゼンゼロアップデート内容について掲載しています。アプデ/予告番組/生放送ゼンゼロの確認にお役立て下さい。",
@@ -501,10 +511,11 @@
         "レミエール": "https://gamewith.jp/zenless/550725",
         "サンブリンガー": "https://gamewith.jp/zenless/560579",
         "儀玄": "https://gamewith.jp/zenless/493803",
-        "セヴェリアン": "https://gamewith.jp/zenless/560560",
+        "カフカ": "https://gamewith.jp/zenless/582698",
         "ノルムー": "https://gamewith.jp/zenless/550733",
-        "フィオニー": "https://gamewith.jp/zenless/560630",
+        "セヴェリアン": "https://gamewith.jp/zenless/560560",
         "千夏": "https://gamewith.jp/zenless/538067",
+        "フィオニー": "https://gamewith.jp/zenless/560630",
         "リュシア": "https://gamewith.jp/zenless/514875",
         "ロクシー": "https://gamewith.jp/zenless/560618",
         "クラレッタ": "https://gamewith.jp/zenless/560588",
@@ -563,7 +574,9 @@
       "gacha_url": "https://gamewith.jp/zenless/452250",
       "banner_chars": [
         "サンブリンガー",
-        "ロビン"
+        "ロビン",
+        "カフカ",
+        "アリス"
       ],
       "tier": [
         {
@@ -580,10 +593,11 @@
           "rank": "SS",
           "chars": [
             "儀玄",
-            "セヴェリアン",
+            "カフカ",
             "ノルムー",
-            "フィオニー",
+            "セヴェリアン",
             "千夏",
+            "フィオニー",
             "リュシア",
             "ロクシー",
             "クラレッタ",
@@ -621,7 +635,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:15+09:00",
+      "fetched_at": "2027-01-01T14:51:52+09:00",
       "error": null
     },
     {
@@ -780,7 +794,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:17+09:00",
+      "fetched_at": "2027-01-01T14:52:01+09:00",
       "error": null
     },
     {
@@ -941,7 +955,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:20+09:00",
+      "fetched_at": "2027-01-01T14:52:03+09:00",
       "error": null
     },
     {
@@ -1047,7 +1061,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:22+09:00",
+      "fetched_at": "2027-01-01T14:52:11+09:00",
       "error": null
     },
     {
@@ -1228,7 +1242,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:24+09:00",
+      "fetched_at": "2027-01-01T14:52:20+09:00",
       "error": null
     },
     {
@@ -1379,7 +1393,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:28+09:00",
+      "fetched_at": "2027-01-01T14:52:23+09:00",
       "error": null
     },
     {
@@ -1557,7 +1571,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:30+09:00",
+      "fetched_at": "2027-01-01T14:52:31+09:00",
       "error": null
     },
     {
@@ -1689,7 +1703,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:32+09:00",
+      "fetched_at": "2027-01-01T14:52:32+09:00",
       "error": null
     },
     {
@@ -1822,7 +1836,7 @@
           ]
         }
       ],
-      "fetched_at": "2027-01-01T08:15:34+09:00",
+      "fetched_at": "2027-01-01T14:52:34+09:00",
       "error": null
     }
   ]
